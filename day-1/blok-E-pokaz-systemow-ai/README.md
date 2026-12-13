@@ -399,25 +399,6 @@ z wymyślonymi statystykami. To częsty błąd narzędzi do prezentacji.
 **Co powiedzieć sali:** „Od notatki dyspozytora o 3:40 do slajdów na zarząd. Każdy etap zrobiło
 inne narzędzie. Na każdym etapie człowiek sprawdzał fakty i liczby".
 
----
-
-## Wariant 60 minut
-
-Blok E ma 60 min, a pełny pokaz zajmuje 90 min. Proponowany podział:
-
-| Zadanie | Czas | Uwagi |
-|---|---|---|
-| 1. ChatGPT | 8 min | |
-| 3. Perplexity | 8 min | |
-| 4. NotebookLM | 10 min | Najważniejsze dla firmy z procedurami |
-| 7. Claude Code | 10 min | |
-| 9. Gamma | 8 min | |
-| 2. Gemini, 6. Genie, 8. GitHub Copilot | 6 min razem | Tylko zrzuty ekranu i odpowiedź na pytanie kontrolne |
-| Tabela różnic + pytania | 10 min | |
-
-Zadanie 5 (MS Copilot) przenieś do Dnia 2, blok D „Copilot vs Claude". Tam zmieści się
-w całości.
-
 ## Narzędzia
 
 - ChatGPT — https://chatgpt.com
