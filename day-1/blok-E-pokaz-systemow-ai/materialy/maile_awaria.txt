@@ -1,0 +1,35 @@
+MAILE DO POKAZU MS COPILOT (DANE FIKCYJNE)
+Przed szkoleniem wyślij je z jednego konta testowego na drugie (albo do siebie) jako jeden wątek
+„Awaria Fabryczna 23.02 – wnioski", w podanej kolejności. Copilot w Outlooku streści wątek.
+Nie używaj prawdziwych skrzynek ani nazwisk pracowników WiK.
+
+------------------------------------------------------------------
+Mail 1
+Od: Kierownik zmiany
+Do: Dyrektor ds. eksploatacji
+Temat: Awaria Fabryczna 23.02 – wnioski
+
+Dzień dobry,
+w nocy 22/23.02 pękła magistrala DN300 na Fabrycznej. Bez wody ok. 2 900 odbiorców przez
+prawie 16 godzin. Opóźnienie o ok. 2 h przez kabel energetyczny w wykopie. Beczkowozy poszły
+do szkoły i przychodni. Raport przygotuję do końca tygodnia.
+Pozdrawiam
+
+------------------------------------------------------------------
+Mail 2
+Od: Rzecznik prasowy
+Do: Dyrektor ds. eksploatacji, Kierownik zmiany
+Temat: RE: Awaria Fabryczna 23.02 – wnioski
+
+Mamy problem wizerunkowy: komunikat na www wyszedł dopiero o 7:15, a zasuwy zamknięto o 4:20.
+Procedura mówi o 60 minutach. Radio nic nie dostało, mimo że przerwa trwała ponad 12 godzin.
+Proponuję dyżur komunikacyjny w nocy albo gotowe szablony komunikatów dla dyspozytorów.
+
+------------------------------------------------------------------
+Mail 3
+Od: Dyrektor ds. eksploatacji
+Do: Rzecznik prasowy, Kierownik zmiany
+Temat: RE: RE: Awaria Fabryczna 23.02 – wnioski
+
+Zgoda co do szablonów. Proszę też o sprawdzenie, ile w tym roku mieliśmy awarii magistral i czy
+to wciąż ten sam materiał. Temat na zarząd 3.03. Kto przygotuje 3–4 slajdy?
