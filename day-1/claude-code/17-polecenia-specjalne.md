@@ -1,8 +1,6 @@
 # Zadanie 17: Polecenia specjalne (/) w Claude Code
 
-Ćwiczenie do szkolenia „Wykorzystanie systemu AI Claude we współpracy z
-Excel, PowerPoint oraz automatyzacja zadań" (Urząd Miejski w Opolu, Dzień 1,
-**Blok D, 60 min: Claude Code – pierwszy kontakt**, materiał dodatkowy).
+Ćwiczenie do szkolenia AI dla Wodociągów i Kanalizacji w Opolu (WiK Opole) — Claude Cowork i Claude Code, materiał dodatkowy do pracy własnej.
 
 **Cel:** poznać kilka poleceń zaczynających się od `/` – jedyną „składnię"
 w Claude Code.

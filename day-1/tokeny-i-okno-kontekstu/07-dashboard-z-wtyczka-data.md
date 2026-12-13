@@ -1,8 +1,6 @@
 # Zadanie 7: Od surowego Excela do dashboardu – wtyczka Data w Cowork
 
-Ćwiczenie do szkolenia „Wykorzystanie systemu AI Claude we współpracy z
-Excel, PowerPoint oraz automatyzacja zadań" (Urząd Miejski w Opolu, Dzień 1,
-**demo prowadzącego na koniec Bloku D** albo praca własna po szkoleniu).
+Ćwiczenie do szkolenia AI dla Wodociągów i Kanalizacji w Opolu (WiK Opole) — tokeny, okno kontekstu i wtyczki, materiał dodatkowy do pracy własnej.
 
 **Cel:** przejść jedną wtyczką cały przepływ analityka: poznaj dane →
 sprawdź jakość → wyczyść → zbuduj dashboard. Komendy `/`, skille
@@ -25,7 +23,7 @@ Zamknijcie je w Excelu przed startem.
 | Plik | Skopiuj z | Klucz |
 |---|---|---|
 | `zestawienie_miesieczne_PRZYKLAD.xlsx` | `../materialy/` | **3 celowe błędy:** pusty wiersz (5), trzy formaty miesiąca (`wrzesień 2026` / `2026-09` / `09.2026`, wiersze 4 i 8), scalona komórka D9:D10 |
-| `zestawienie_roczne_2026.xlsx` | `../claude-code-cli/materialy/` | arkusz `Wykonanie`: 8 działów (600–926), plan roczny, miesiące I–VIII |
+| `zestawienie_roczne_2026.xlsx` | `../materialy/` | arkusz `Wykonanie`: 8 działów (110–420), plan roczny, miesiące I–VIII |
 
 ## Kroki
 
@@ -119,7 +117,7 @@ renderowania). Otwórzcie `.html` w przeglądarce.
 w prezentację.
 ```
 
-Wynik `.png` – materiał na Dzień 3.
+Wynik `.png` – materiał na Dzień 3 (prezentacje z AI).
 
 ## Na co zwrócić uwagę
 
@@ -131,7 +129,7 @@ Wynik `.png` – materiał na Dzień 3.
 - **To zjada tokeny.** Cały przepływ potrafi zużyć sporą część limitu.
   Uruchamiajcie świadomie, nie „żeby zobaczyć".
 - **Dashboard HTML ≠ Power BI.** Nie odświeży się sam – trzeba uruchomić
-  komendę ponownie. Odświeżalne raporty to Blok E.
+  komendę ponownie. Odświeżalne raporty to osobny temat.
 - **Wtyczka czyta cały plik do okna i wysyła do dostawcy.** Na realnych
   zestawieniach – tylko za pisemną zgodą i po ustaleniach z IT.
 

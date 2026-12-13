@@ -16,15 +16,15 @@ zamiast za każdym razem tłumaczyć Claude, jak ma wyglądać taka notatka.
 **Skill** to spakowany zestaw instrukcji, który uczy Claude wykonywania
 konkretnego zadania w powtarzalny sposób. To dokładnie sytuacja z Procesu 2
 i 3: co miesiąc powstaje to samo zestawienie i ta sama potrzeba – krótkie
-wyjaśnienie, które wydziały odbiegają od planu i dlaczego. Zamiast za
+wyjaśnienie, które działy odbiegają od planu i dlaczego. Zamiast za
 każdym razem pisać ten sam długi prompt, zapisujemy go raz jako skill.
 
 Skill będzie znał dwa stałe formaty notatki:
 
 | Format | Dla kogo | Charakter |
 |---|---|---|
-| **Notatka wewnętrzna** | przełożona / kierownik wydziału | krótka, tylko istotne odchylenia, same liczby i jedno zdanie kontekstu |
-| **Notatka dla interesariuszy** | bank / rada miasta | pełne zdania, kontekst przyczyny, konsekwencje, rekomendacja – nawiązuje do DataPOV, który poznacie w Dniu 3 |
+| **Notatka wewnętrzna** | przełożona / kierownik działu | krótka, tylko istotne odchylenia, same liczby i jedno zdanie kontekstu |
+| **Notatka dla interesariuszy** | bank / rada nadzorcza | pełne zdania, kontekst przyczyny, konsekwencje, rekomendacja – nawiązuje do DataPOV, który poznacie w Dniu 3 |
 
 ## Materiały
 
@@ -32,7 +32,7 @@ Skill będzie znał dwa stałe formaty notatki:
   i tworzeniem plików (**Ustawienia → Capabilities** – *code execution
   and file creation*). **Skills działają także na darmowym planie.**
 - Plik `../materialy/zestawienie_miesieczne_PODSUMOWANIE.xlsx` (ten sam,
-  co w [zadaniu 3](03-analiza-dokumentu-excel.md), Część 2) – 10 wydziałów,
+  co w [zadaniu 3](03-analiza-dokumentu-excel.md), Część 2) – 10 działów,
   7 przekracza plan.
 - Notatnik (lub dowolny edytor tekstu) i możliwość spakowania folderu do
   ZIP – na Windows: prawy przycisk myszy → **Kompresuj do pliku ZIP**.
@@ -67,9 +67,9 @@ językiem.
    ---
    name: notatka-odchylenia-budzetowe
    description: Przygotowuje notatkę o odchyleniach budżetowych (plan vs
-     wykonanie) na podstawie zestawienia wydziałów, w jednym z dwóch
+     wykonanie) na podstawie zestawienia działów, w jednym z dwóch
      stałych formatów – krótkim wewnętrznym lub rozszerzonym dla banku/
-     rady miasta. Używaj, gdy użytkownik dostarcza zestawienie planu i
+     rady nadzorczej. Używaj, gdy użytkownik dostarcza zestawienie planu i
      wykonania budżetu i prosi o notatkę, podsumowanie odchyleń lub
      wyjaśnienie przekroczeń.
    ---
@@ -78,11 +78,11 @@ językiem.
 
    ## Kontekst
 
-   Dane wejściowe to zestawienie wydziałów z kolumnami: dział, kwota
+   Dane wejściowe to zestawienie działów z kolumnami: dział, kwota
    planowana, kwota wykonana, okres. Zadanie: policzyć odchylenie
    (wykonanie minus plan) i przygotować notatkę – domyślnie w formacie
    wewnętrznym, chyba że użytkownik wskaże inaczej (np. „dla banku",
-   „dla rady miasta").
+   „dla rady nadzorczej").
 
    ## Próg istotności
 
@@ -97,22 +97,22 @@ językiem.
    - Odchylenia sortuj malejąco według wartości bezwzględnej (największe
      najpierw) – tak łatwiej dostrzec priorytety.
    - Nigdy nie podawaj nazwisk konkretnych pracowników ani kierowników
-     wydziałów – notatka dotyczy liczb, nie osób.
+     działów – notatka dotyczy liczb, nie osób.
    - Jeśli nie znasz faktycznej przyczyny odchylenia (a zwykle nie znasz –
      dane wejściowe jej nie zawierają), napisz to wprost: „przyczyna do
-     potwierdzenia z wydziałem" zamiast zgadywać.
+     potwierdzenia z działem" zamiast zgadywać.
 
    ## Format A – notatka wewnętrzna (domyślna)
 
-   Dla przełożonej/kierownika wydziału. Struktura:
+   Dla przełożonej/kierownika działu. Struktura:
 
-   1. Jedno zdanie nagłówka: okres i liczba wydziałów z istotnym
+   1. Jedno zdanie nagłówka: okres i liczba działów z istotnym
       odchyleniem.
    2. Lista punktowana istotnych odchyleń, max 6 pozycji: dział, kwota
       odchylenia, procent, „przyczyna do potwierdzenia" jeśli nieznana.
    3. Bez wstępu ani zakończenia – ma być czytelna w 15 sekund.
 
-   ## Format B – notatka dla interesariuszy (bank / rada miasta)
+   ## Format B – notatka dla interesariuszy (bank / rada nadzorcza)
 
    Pełne zdania, w duchu DataPOV (punkt widzenia + stawka):
 
@@ -125,8 +125,8 @@ językiem.
       oznaczają dla całości budżetu (np. czy się kompensują, czy
       kumulują ryzyko przekroczenia planu rocznego).
    4. **Rekomendacja** – jedno zdanie: co warto zrobić dalej (np.
-      „warto potwierdzić przyczynę z trzema największymi wydziałami
-      przed wysyłką do rady miasta").
+      „warto potwierdzić przyczynę z trzema największymi działami
+      przed wysyłką do rady nadzorczej").
 
    ## Na końcu każdej notatki
 
@@ -187,11 +187,11 @@ to ręcznie, żeby wiedzieć, co jest w środku.
 - **Claude nie zna prawdziwej przyczyny odchylenia** – zna tylko liczby z
   zestawienia. Skill celowo każe pisać „przyczyna do potwierdzenia",
   zamiast zmyślać wyjaśnienie, które brzmi wiarygodnie, ale nim nie jest
-  (to samo zjawisko halucynacji, o którym była mowa w Bloku A).
+  (to samo zjawisko halucynacji, o którym była mowa we wstępie do AI).
 - Ten sam mechanizm – stały próg istotności, stały format, dwa warianty
   odbiorcy – przyda się przy każdym cyklicznym raporcie, nie tylko przy
   odchyleniach budżetowych: prognozach, sprawozdaniach, zestawieniach dla
-  rady miasta.
+  rady nadzorczej.
 - Jeśli skill się nie uruchamia, sprawdź kolejno: czy wykonywanie kodu
   jest włączone w **Ustawieniach → Capabilities**, czy skill jest
   włączony przełącznikiem i czy plik nazywa się dokładnie `SKILL.md`.

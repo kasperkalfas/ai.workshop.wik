@@ -1,4 +1,4 @@
-# Zadania: Claude — Blok C, Dzień 1
+# Zadania: Claude Czat — WiK Opole
 
 ## W skrócie
 
@@ -8,13 +8,19 @@ jest sytuacja, co ma zrobić i jakie są ograniczenia. Na koniec Claude sprawdza
 przykładowy plik Excel i wyłapuje w nim błędy. Dodatkowe zadania do domu:
 kalendarz, wyszukiwanie podróży, limity konta i własne „przepisy" dla Claude.
 
-Zestaw ćwiczeń praktycznych do szkolenia „Wykorzystanie systemu AI Claude we
-współpracy z Excel, PowerPoint oraz automatyzacja zadań" (Urząd Miejski w
-Opolu, prowadzący: Kasper Kalfas).
+Zestaw ćwiczeń praktycznych do szkolenia AI dla Wodociągów i Kanalizacji w Opolu (WiK Opole) — praca z Claude Czat, uzupełnienie bloku „Narzędzia GenAI” (Dzień 1) i porównania Copilot vs Claude (Dzień 2).
 
-**Miejsce w agendzie:** Dzień 1, **Blok C (60 min, 9:45–10:45): Claude Czat
-w przeglądarce** — pogłębione poznanie interfejsu Claude (funkcje, dobre
-praktyki promptowania). Pełna agenda: `../../agenda/Agenda_szkolenia.md`.
+**Miejsce w agendzie:** uzupełnienie bloku „Narzędzia GenAI” (Dzień 1) – dobre
+praktyki promptowania i funkcje Claude Czat; materiał do porównania Copilot vs
+Claude (Dzień 2). Pełna agenda: `../../agenda/Agenda_szkolenia.md`.
+
+**Procesy w ćwiczeniach** (fikcyjne, wzorowane na pracy działu finansowego WiK):
+**Proces 1** – raz w miesiącu koszty działów z systemu ERP trafiają do zestawienia
+miesięcznego w Excelu; **Proces 2** – dane z zestawień miesięcznych trafiają do
+zestawienia rocznego z prognozą kosztów dla banku i rady nadzorczej; **Proces 3** –
+z zestawienia rocznego powstaje prezentacja dla zarządu i interesariuszy. Dane:
+`day-1/materialy/` (`generuj_dane_wik.py` odtwarza pliki i wypisuje klucz).
+
 
 Claude to asystent AI od firmy Anthropic – prowadzi rozmowę w naturalnym
 języku (również po polsku), analizuje wgrane dokumenty i pomaga w pisaniu,
@@ -41,29 +47,29 @@ planowaniu oraz pracy z tekstem i arkuszami.
    przyciskiem **"New chat"** (Nowa rozmowa); wcześniejsze rozmowy znajdziesz
    na liście po lewej stronie.
 
-## ⚠️ Zasada bezpiecznego użycia danych (przypomnienie z Bloku B)
+## ⚠️ Zasada bezpiecznego użycia danych (przypomnienie z bloku o danych)
 
 We wszystkich zadaniach poniżej pracujemy wyłącznie na danych
-**fikcyjnych/zanonimizowanych**, wzorowanych na realnych procesach urzędu.
+**fikcyjnych/zanonimizowanych**, wzorowanych na realnych procesach firmy.
 **Nie wklejaj i nie wgrywaj do Claude prawdziwych danych budżetowych z ERP
-ani innych danych osobowych/poufnych urzędu** bez pisemnej zgody
+ani innych danych osobowych/poufnych firmy** bez pisemnej zgody
 Zamawiającego – to wymóg umowy szkoleniowej, nie tylko dobra praktyka.
 
-## Spis zadań — Blok C, na żywo (60 min)
+## Spis zadań — część główna (60 min)
 
 1. [01 – Formuła P.K.Z.O.](01-formula-pkzo.md) *(ok. 20 min)* – budowanie
    skutecznych promptów: Persona, Kontekst, Zadanie, Ograniczenia, na
-   przykładach z pracy urzędu. Podstawa, z której korzystają kolejne
+   przykładach z pracy firmy. Podstawa, z której korzystają kolejne
    zadania – nie pomijać.
 2. [02 – Funkcje interfejsu Claude](02-funkcje-interfejsu.md) *(ok. 20 min)*
    – wgrywanie plików, Artifacts (tabele/dokumenty), styl odpowiedzi,
    pamięć, historia rozmów.
 3. [03 – Bezpieczna analiza arkusza budżetowego](03-analiza-dokumentu-excel.md)
    *(ok. 20 min)* – Claude czyta fikcyjny plik Excel wzorowany na Procesie
-   1, wykrywa typowe błędy z Bloku B i przygotowuje podsumowanie. Najbliższe
-   temu, co czeka Was w Dniu 2.
+   1, wykrywa typowe błędy z bloku o danych i przygotowuje podsumowanie. Najbliższe
+   temu, co robi Claude Code na plikach.
 
-To domyka Blok C. Materiał dodatkowy poniżej to praca własna, nie na żywo.
+To domyka część główną. Materiał dodatkowy poniżej to praca własna, nie na żywo.
 
 ## Pliki wsadowe
 
@@ -73,9 +79,9 @@ powyżej.
 
 | Plik | Używany w | Zawartość | Rola w ćwiczeniu |
 |---|---|---|---|
-| [`zestawienie_przykladowe.xlsx`](../materialy/zestawienie_przykladowe.xlsx) | [Zadanie 2](02-funkcje-interfejsu.md) oraz [Zadanie 8](08-skille-z-internetu.md), Część 1 | 7 wydziałów, wrzesień 2026, bez błędów | poznanie interfejsu (upload, Artifacts) na czystych danych; w zadaniu 8 – test zasady „formuły, nie wpisane wyniki" ze skilla `xlsx` (wiersz Razem) |
-| [`zestawienie_miesieczne_PRZYKLAD.xlsx`](../materialy/zestawienie_miesieczne_PRZYKLAD.xlsx) | [Zadanie 3](03-analiza-dokumentu-excel.md), Część 1 (i punkt wyjścia do Części 3) | 9 wierszy (1 pusty), wrzesień 2026 | 3 celowe błędy z Bloku B: pusty wiersz (5), niespójny format daty (wiersze 4 i 8: „2026-09", „09.2026" zamiast „wrzesień 2026"), scalona komórka Miesiąc (D9:D10) – klucz odpowiedzi dla prowadzącego |
-| [`zestawienie_miesieczne_PODSUMOWANIE.xlsx`](../materialy/zestawienie_miesieczne_PODSUMOWANIE.xlsx) | [Zadanie 3](03-analiza-dokumentu-excel.md), Część 2; [Zadanie 7](07-skill-notatka-budzetowa.md); [Zadanie 8](08-skille-z-internetu.md), Część 3 | 10 wydziałów, październik 2026, bez błędów | 7 z 10 wydziałów przekracza plan (od +112 000 do +7 000 zł) – limit „max 6 wierszy" w prompcie P.K.Z.O. wymusza realny wybór i sortowanie; w zadaniu 7 testuje własny skill (próg istotności 5% / 20 000 zł), w zadaniu 8 – raport statusu ze skilla `internal-comms` |
+| [`zestawienie_przykladowe.xlsx`](../materialy/zestawienie_przykladowe.xlsx) | [Zadanie 2](02-funkcje-interfejsu.md) oraz [Zadanie 8](08-skille-z-internetu.md), Część 1 | 7 działów, wrzesień 2026, bez błędów | poznanie interfejsu (upload, Artifacts) na czystych danych; w zadaniu 8 – test zasady „formuły, nie wpisane wyniki" ze skilla `xlsx` (wiersz Razem) |
+| [`zestawienie_miesieczne_PRZYKLAD.xlsx`](../materialy/zestawienie_miesieczne_PRZYKLAD.xlsx) | [Zadanie 3](03-analiza-dokumentu-excel.md), Część 1 (i punkt wyjścia do Części 3) | 9 wierszy (1 pusty), wrzesień 2026 | 3 celowe błędy z bloku o danych: pusty wiersz (5), niespójny format daty (wiersze 4 i 8: „2026-09", „09.2026" zamiast „wrzesień 2026"), scalona komórka Miesiąc (D9:D10) – klucz odpowiedzi dla prowadzącego |
+| [`zestawienie_miesieczne_PODSUMOWANIE.xlsx`](../materialy/zestawienie_miesieczne_PODSUMOWANIE.xlsx) | [Zadanie 3](03-analiza-dokumentu-excel.md), Część 2; [Zadanie 7](07-skill-notatka-budzetowa.md); [Zadanie 8](08-skille-z-internetu.md), Część 3 | 10 działów, październik 2026, bez błędów | 7 z 10 działów przekracza plan (od +112 000 do +7 000 zł) – limit „max 6 wierszy" w prompcie P.K.Z.O. wymusza realny wybór i sortowanie; w zadaniu 7 testuje własny skill (próg istotności 5% / 20 000 zł), w zadaniu 8 – raport statusu ze skilla `internal-comms` |
 
 Zadania **bez pliku wsadowego** (celowo): 1 (samo promptowanie), 4 i 5
 (pracują na prywatnym kalendarzu / konektorach podróży), 6 (lektura +
@@ -88,16 +94,16 @@ krok.
 
 Poniższe zadania pokazują, jak podłączyć do Claude własne, **prywatne**
 usługi (Kalendarz, wyszukiwarki podróży), jak rozumieć plany i limity
-(w tym plan Team, na którym pracuje Urząd), jak zbudować własny skill do
+(w tym plan Team, na którym pracuje WiK), jak zbudować własny skill do
 cyklicznej notatki budżetowej i jak bezpiecznie korzystać z gotowych skilli
 z internetu. Ciekawe i przydatne, ale **wykraczają poza zakres
-60-minutowego Bloku C** – nie omawiamy ich na żywo.
+60-minutowej części głównej** – nie omawiamy ich na żywo.
 
 **Zanim podłączysz jakąkolwiek usługę:**
 
 1. **Podłączaj wyłącznie własne, prywatne konta** – nigdy skrzynki/dysku/
-   kalendarza służbowego urzędu ani cudzego konta, bez pisemnej zgody i
-   wiedzy IT/PNT. Ta sama zasada bezpieczeństwa danych z Bloku B dotyczy
+   kalendarza służbowego firmy ani cudzego konta, bez pisemnej zgody i
+   wiedzy IT/PNT. Ta sama zasada bezpieczeństwa danych z bloku o danych dotyczy
    integracji z usługami, nie tylko wklejanych plików.
 2. **Przeczytaj ekran zgód** przy podłączaniu – zobaczysz tam, do czego
    dokładnie przyznajesz dostęp (ten sam mechanizm, co logowanie przez
@@ -121,22 +127,22 @@ z internetu. Ciekawe i przydatne, ale **wykraczają poza zakres
 
 4. [04 – Google Calendar](04-google-calendar.md) – sprawdzanie dostępności,
    tworzenie i modyfikowanie wydarzeń (spotkania zespołu budżetowego z
-   wydziałami).
+   działami).
 5. [05 – Podróże: Booking.com i Kiwi.com](05-podroze-booking-kiwi.md) –
    wyszukiwanie lotów i noclegów, porównanie ofert; z rozróżnieniem od
    procedury delegacji służbowej.
 6. [06 – Plany i limity](06-plany-i-limity.md) – darmowy Claude, plan Team
-   Urzędu (miejsca Standard/Premium), Claude Code (CLI) i jego limity.
+   WiK (miejsca Standard/Premium), Claude Code (CLI) i jego limity.
 7. [07 – Własny skill: notatka o odchyleniach budżetowych](07-skill-notatka-budzetowa.md)
    – budowa własnego skilla od zera (próg istotności, dwa formaty:
-   wewnętrzny i dla banku/rady miasta); wymaga włączonego wykonywania kodu
+   wewnętrzny i dla banku/rady nadzorczej); wymaga włączonego wykonywania kodu
    w Ustawieniach.
 8. [08 – Gotowe skille z internetu](08-skille-z-internetu.md) – przegląd
-   oficjalnego repozytorium Anthropic pod kątem przydatności w Urzędzie
+   oficjalnego repozytorium Anthropic pod kątem przydatności w WiK
    (`xlsx`/`pptx`/`docx`/`pdf` – wbudowane, warto znać zasady;
    `internal-comms` – do instalacji), checklist bezpieczeństwa, instalacja
    `internal-comms`, test na fikcyjnym zestawieniu i **dostosowanie skilla
-   do zasad Urzędu**. Najlepiej po zadaniu 7.
+   do zasad WiK**. Najlepiej po zadaniu 7.
 
 ## Jak korzystać z tych plików
 

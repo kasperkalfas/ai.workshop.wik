@@ -1,12 +1,12 @@
 # Zadanie 2: Czym jest Claude Code i czym różni się od zwykłego chatbota?
 
-> **Materiał wprowadzający – przygotowanie do Bloku D i Dnia 2.** Dzień 2
+> **Materiał wprowadzający do zestawu Claude Code.** Praca
 > („praca na komórkach Excela i automatyzacja") opiera się na Claude Code,
 > nie na Claude Czat. Ten plik ma sprawić, że nie zaczniecie od zera.
 
-**Cel:** wiedzieć, czym Claude Code różni się od Claude Czat (Blok C)
+**Cel:** wiedzieć, czym Claude Code różni się od Claude Czat (zestaw Claude Czat)
 i od Cowork (zadanie 1) – i zobaczyć to na własne oczy, zanim usiądziecie
-do niego w Bloku D.
+do niego w kolejnych zadaniach zestawu.
 **Poziom:** podstawowy
 **Czas:** ok. 10 minut
 
@@ -24,7 +24,7 @@ siada przy Twoim komputerze, otwiera wskazany folder i pracuje w nim.
 
 ## Trzy narzędzia obok siebie
 
-| | Claude Czat (Blok C) | Cowork (zadanie 1) | Claude Code (Blok D, Dzień 2) |
+| | Claude Czat (zestaw Claude Czat) | Cowork (zadanie 1) | Claude Code (zadania 6–19) |
 |---|---|---|---|
 | Gdzie | przeglądarka, claude.ai | aplikacja Claude, klikane | terminal lub aplikacja, w konkretnym folderze |
 | Pliki | ręcznie wgrywasz i pobierasz | pracuje w wskazanym folderze | pracuje bezpośrednio w folderze na dysku |
@@ -33,12 +33,12 @@ siada przy Twoim komputerze, otwiera wskazany folder i pracuje w nim.
 
 Cowork i Claude Code to ten sam mechanizm w dwóch opakowaniach: Cowork
 jest łatwiejszy na start, Claude Code daje pełną kontrolę nad plikami
-i poleceniami. Claude Code wymaga min. planu Pro – Urząd ma Team.
+i poleceniami. Claude Code wymaga min. planu Pro – WiK ma Team.
 
 ## Kroki
 
 1. **Zajrzyj do agendy** (`../../agenda/Agenda_szkolenia.md`) – sprawdź,
-   co jest zaplanowane na Blok D Dnia 1 i na Dzień 2.
+   co jest zaplanowane w zadaniach 6–19.
 2. **Zobacz Claude Code na żywo.** Poproś prowadzącego (albo otwórz sam,
    jeśli masz już zainstalowany – zadanie 6) i wpisz pierwsze zdanie:
 
@@ -63,7 +63,7 @@ i poleceniami. Claude Code wymaga min. planu Pro – Urząd ma Team.
 ## Na co zwrócić uwagę
 
 - **Nie musisz umieć programować.** Czarne okno terminala to tylko wygląd.
-- Skoro Claude Code ma dostęp do plików, w Bloku D i Dniu 2 pracujecie na
+- Skoro Claude Code ma dostęp do plików, w zadaniach 6–19 pracujecie na
   **fikcyjnych kopiach**, nigdy na oryginalnych danych z ERP.
 
 ## Notatki własne

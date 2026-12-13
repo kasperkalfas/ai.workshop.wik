@@ -1,18 +1,16 @@
 # Zadanie 12: Gdzie jestem? – nawigacja po folderach przez rozmowę
 
-Ćwiczenie do szkolenia „Wykorzystanie systemu AI Claude we współpracy z
-Excel, PowerPoint oraz automatyzacja zadań" (Urząd Miejski w Opolu, Dzień 1,
-**Blok D, 60 min: Claude Code – pierwszy kontakt**).
+Ćwiczenie do szkolenia AI dla Wodociągów i Kanalizacji w Opolu (WiK Opole) — Claude Cowork i Claude Code, materiał dodatkowy do pracy własnej.
 
 **Cel:** poruszać się po folderach słowami zamiast Eksploratorem.
 **Poziom:** podstawowy
 **Czas:** ok. 5 minut
 
-> Tu zaczyna się druga część Bloku D: **nawigacja w Windows z AI**.
+> Tu zaczyna się druga część zestawu: **nawigacja w Windows z AI**.
 
 ## Materiały
 
-- Folder `test-claude-code` (po zadaniu 11): pliki `UM_*.xlsx` w folderze
+- Folder `test-claude-code` (po zadaniu 11): pliki `WiK_*.xlsx` w folderze
   głównym, w `archiwum/` lipiec i sierpień.
 
 ## Kroki

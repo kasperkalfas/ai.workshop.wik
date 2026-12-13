@@ -4,8 +4,8 @@
 > bloku „Claude Czat w przeglądarce" (tam ćwiczymy formułę P.K.Z.O., interfejs
 > i bezpieczną analizę arkusza – zadania 1–3). To zadanie do samodzielnej
 > pracy po szkoleniu. **Podłączaj wyłącznie własne, prywatne konto Google –
-> nigdy oficjalnego systemu/konta urzędu bez pisemnej zgody i wiedzy IT/PNT**
-> (zasada z Bloku B dotyczy też integracji, nie tylko wklejanych danych).
+> nigdy oficjalnego systemu/konta firmy bez pisemnej zgody i wiedzy IT/PNT**
+> (zasada z bloku o danych dotyczy też integracji, nie tylko wklejanych danych).
 
 **Cel:** podłączyć kalendarz Google i zlecić Claude realne zadania
 planistyczne: sprawdzenie dostępności, utworzenie i modyfikację wydarzenia.
@@ -48,12 +48,12 @@ uważnie, co Claude proponuje zrobić, zanim potwierdzisz.
    ```
    P: Jesteś asystentem organizującym moje spotkania.
    K: Planuję cykliczne spotkanie zespołu ds. zestawień budżetowych
-      z przedstawicielami wydziałów urzędu.
+      z przedstawicielami działów firmy.
    Z: Utwórz w moim kalendarzu wydarzenie testowe.
    O: Nazwa "TEST – spotkanie zespołu budżetowego", w przyszły wtorek
       o 10:00, czas trwania 45 minut, z opisem zawierającym trzy punkty
       agendy (np. przegląd wykonania budżetu, przygotowanie zestawienia
-      miesięcznego, pytania do wydziałów).
+      miesięcznego, pytania do działów).
    ```
 
 5. Sprawdź w Google Calendar, czy wydarzenie się pojawiło i czy zgadzają
@@ -77,16 +77,16 @@ uważnie, co Claude proponuje zrobić, zanim potwierdzisz.
   i najpierw poproś o listę tego, co ma zostać usunięte.
 - Kalendarz to dane osobowe także innych osób – nazwy spotkań i listy
   uczestników. Dlatego to zadanie robimy tylko na prywatnym kalendarzu,
-  nigdy na kalendarzu służbowym urzędu bez zgody IT/PNT.
-- Największa realna oszczędność czasu w pracy urzędu to szukanie wspólnych
-  terminów na spotkania z wydziałami i przypominanie o cyklicznych
+  nigdy na kalendarzu służbowym firmy bez zgody IT/PNT.
+- Największa realna oszczędność czasu w pracy firmy to szukanie wspólnych
+  terminów na spotkania z działami i przypominanie o cyklicznych
   terminach (np. co miesiąc: zamknięcie zestawienia, przygotowanie
   materiału dla banku) – to właśnie ten mechanizm.
 
-## A co z Outlookiem / kalendarzem Microsoft? (realia Urzędu)
+## A co z Outlookiem / kalendarzem Microsoft? (realia WiK)
 
 To ćwiczenie robimy na **Google Calendar**, bo można je bezpiecznie wykonać
-na własnym, prywatnym koncie. Urząd pracuje jednak w środowisku
+na własnym, prywatnym koncie. WiK pracuje jednak w środowisku
 **Microsoft 365**, więc warto wiedzieć, że mechanizm ma swój odpowiednik:
 **connector Microsoft 365** (Outlook Mail, Outlook Kalendarz, OneDrive/
 SharePoint, Teams). Działa analogicznie do Google Calendar – Claude może
@@ -95,7 +95,7 @@ edytować i usuwać wpisy w kalendarzu oraz wysyłać maile.
 
 Formalnie jest to osobny produkt w Microsoft Marketplace –
 [„M365 Connector for Claude" by Anthropic](https://marketplace.microsoft.com/pl-pl/product/saas/anthropic.microsoft-365-connector-for-claude?tab=overview)
-– czyli aplikacja SaaS, którą **admin Microsoft 365 po stronie Urzędu**
+– czyli aplikacja SaaS, którą **admin Microsoft 365 po stronie WiK**
 musiałby świadomie zainstalować/autoryzować w swoim tenancie (podobnie
 jak każdą inną aplikację z Marketplace wymagającą zgody na uprawnienia).
 
@@ -103,11 +103,11 @@ jak każdą inną aplikację z Marketplace wymagającą zgody na uprawnienia).
 wpisu w Microsoft Marketplace):**
 
 - Connector M365 jest dostępny na wszystkich planach, w tym na planie
-  **Team**, na którym pracuje Urząd (patrz `06-plany-i-limity.md`).
+  **Team**, na którym pracuje WiK (patrz `06-plany-i-limity.md`).
 - Wymaga **konta firmowego** – Microsoft Entra tenant na planie biznesowym
   (prywatne konto @outlook.com/@hotmail.com nie zadziała).
 - Wymaga **jednorazowej zgody administratora** (Global Administrator
-  Microsoft Entra po stronie IT Urzędu – to on instaluje/autoryzuje
+  Microsoft Entra po stronie IT WiK – to on instaluje/autoryzuje
   connector z Marketplace), a w organizacji na planie Team/Enterprise
   dodatkowo właściciel organizacji na Claude musi najpierw włączyć
   connector – dopiero potem poszczególni pracownicy łączą się
@@ -119,7 +119,7 @@ wpisu w Microsoft Marketplace):**
   wiadomości na Teams) jest **zablokowany domyślnie** i admin musi go
   świadomie włączyć osobno.
 - Architektura: to "Anthropic-hosted" proxy – dokumenty/maile/pliki
-  fizycznie zostają w tenancie Microsoft Urzędu, ale **treść jest pobierana
+  fizycznie zostają w tenancie Microsoft WiK, ale **treść jest pobierana
   i przetwarzana przez Anthropic w momencie zapytania** (nie jest to więc
   sytuacja, w której dane "nigdy nie opuszczają Microsoftu"). Wyniki
   wywołań narzędzia (tool calls), jeśli chat jest zapisywany, **są
@@ -129,9 +129,9 @@ wpisu w Microsoft Marketplace):**
 **Uwaga kluczowa:** to już nie jest ćwiczenie na prywatnych, testowych
 danych, tylko żywe podłączenie do realnej skrzynki/kalendarza, w którym
 treść realnie przepływa przez systemy Anthropic i może zostać zapisana w
-historii czatu. Zgodnie z zasadą z Bloku B i z `CLAUDE.md` (sekcja o
+historii czatu. Zgodnie z zasadą z bloku o danych i z `CLAUDE.md` (sekcja o
 bezpieczeństwie danych), podłączenie connectora M365 do **służbowego**
-konta Urzędu — i tym bardziej jakiekolwiek działanie na realnych danych
+konta WiK — i tym bardziej jakiekolwiek działanie na realnych danych
 osobowych/poufnych przez ten connector — wymaga pisemnej zgody
 Zamawiającego oraz ustaleń z IT/PNT, dokładnie tak samo jak w przypadku
 kalendarza Google. To ćwiczenie na żywo pokazujemy więc tylko na koncie
@@ -142,5 +142,5 @@ demo/testowym, nigdy na prawdziwej skrzynce uczestniczek szkolenia.
 - Czy Claude poprawnie zrozumiał określenia względne ("przyszły wtorek",
   "za dwa tygodnie")?
 - Jakie zadanie kalendarzowe wykonujesz najczęściej w swojej pracy (np.
-  umawianie spotkań z wydziałami, pilnowanie terminów sprawozdań) i czy
+  umawianie spotkań z działami, pilnowanie terminów sprawozdań) i czy
   dałoby się je w ten sposób przyspieszyć?

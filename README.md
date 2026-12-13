@@ -20,7 +20,8 @@ Najważniejsza zasada: **wszystkie dane w ćwiczeniach są wymyślone**.
 ## Agenda
 
 Wersja robocza na podstawie agendy od PNT z 13.10.2026, z dodanym blokiem o etyce AI. Godziny są
-propozycją (8:30–13:00, 4 h zajęć i dwie przerwy po 15 min), czasy Dnia 1 do potwierdzenia z PNT.
+propozycją (8:30–13:00, 4 h zajęć i dwie przerwy po 15 min). Dzień 1 trwa do 13:15, bo ma przerwę
+30 min o 9:30; czasy Dnia 1 do potwierdzenia z PNT.
 Pełny opis bloków: [agenda/Agenda_szkolenia.md](agenda/Agenda_szkolenia.md).
 
 ### Dzień 1 — Podstawy AI, etyka, dane i narzędzia GenAI
@@ -28,12 +29,13 @@ Pełny opis bloków: [agenda/Agenda_szkolenia.md](agenda/Agenda_szkolenia.md).
 | Godzina | Blok | Co w bloku |
 |---|---|---|
 | 8:30 – 9:00 | A. Przedstawienie i świadomość AI (PNT) | Przedstawienie, oczekiwania wobec szkolenia |
-| 9:00 – 10:15 | B. Wstęp do AI: ML, GenAI, Tooling | ML w wodociągach, LLM i Bielik, RAG, agenci, halucynacje |
-| 10:15 – 10:30 | Przerwa | |
-| 10:30 – 11:00 | C. Etyka AI | 7 wymagań godnej zaufania AI, „AI przygotowuje, człowiek decyduje", ćwiczenie w parach |
-| 11:00 – 11:45 | D. Dane jako fundament AI | Data First, AI Second; jakość danych; co wolno wprowadzać do AI; ćwiczenie z odczytami |
-| 11:45 – 12:00 | Przerwa | |
-| 12:00 – 13:00 | E. Przedstawienie narzędzi GenAI | Mapa narzędzi, wybór narzędzia, P.K.Z.O., demo i ćwiczenia |
+| 9:00 – 9:30 | B. Wstęp do AI, cz. 1 | Uczenie maszynowe w wodociągach |
+| 9:30 – 10:00 | Przerwa (30 min) | |
+| 10:00 – 10:45 | B. Wstęp do AI, cz. 2 | GenAI, LLM i Bielik, RAG, agenci, halucynacje |
+| 10:45 – 11:15 | C. Etyka AI | 7 wymagań godnej zaufania AI, „AI przygotowuje, człowiek decyduje", ćwiczenie w parach |
+| 11:15 – 12:00 | D. Dane jako fundament AI | Data First, AI Second; jakość danych; co wolno wprowadzać do AI; ćwiczenie z odczytami |
+| 12:00 – 12:15 | Przerwa | |
+| 12:15 – 13:15 | E. Przedstawienie narzędzi GenAI | Mapa narzędzi, wybór narzędzia, P.K.Z.O., demo i ćwiczenia |
 
 ### Dzień 2 — Systemy AI, koszty, regulacje i porównanie narzędzi
 

@@ -1,11 +1,9 @@
 # Zadanie 1: Czym są tokeny – demo na tokenizerze
 
-Ćwiczenie do szkolenia „Wykorzystanie systemu AI Claude we współpracy z
-Excel, PowerPoint oraz automatyzacja zadań" (Urząd Miejski w Opolu, Dzień 1,
-wstęp do **Bloku D: Claude Code – pierwszy kontakt**).
+Ćwiczenie do szkolenia AI dla Wodociągów i Kanalizacji w Opolu (WiK Opole) — tokeny, okno kontekstu i wtyczki, materiał dodatkowy do pracy własnej.
 
 **Cel:** zobaczyć na liczniku, że model nie czyta słów, tylko „tokeny" –
-i wyczuć, ile tokenów zajmuje typowy tekst urzędowy.
+i wyczuć, ile tokenów zajmuje typowy tekst służbowy.
 **Poziom:** podstawowy
 **Czas:** ok. 7 minut
 
@@ -21,7 +19,7 @@ Team. Nikt nie liczy słów ani stron.
 - https://platform.openai.com/tokenizer – tokenizer OpenAI (Claude ma
   własny, ale mechanizm jest ten sam; ten jest publiczny i kolorowy).
 - Zdania z kroków poniżej. **Tylko tekst fikcyjny** – nigdy fragmenty
-  realnych dokumentów Urzędu.
+  realnych dokumentów WiK.
 
 ## Kroki
 
@@ -44,10 +42,10 @@ Team. Nikt nie liczy słów ani stron.
    **Sprawdź:** więcej tokenów niż po angielsku – „szkoleniu" to 2–3
    kawałki. Tokenizery uczyły się głównie na angielskim.
 
-4. Zdanie urzędowe (fikcyjne):
+4. Zdanie służbowe (fikcyjne):
 
    ```
-   Wydział Finansowy przekazuje zestawienie wykonania budżetu za sierpień 2026 r. w załączeniu.
+   Dział Finansowy przekazuje zestawienie wykonania budżetu za sierpień 2026 r. w załączeniu.
    ```
 
    Zapiszcie liczbę znaków i tokenów, policzcie **znaki ÷ tokeny**.
@@ -68,7 +66,7 @@ Team. Nikt nie liczy słów ani stron.
 - **Trzy liczby do zapamiętania** (tekst angielski): 1 token ≈ 4 znaki;
   1 000 tokenów ≈ 750 słów; 1 000 000 tokenów ≈ całe dzieła Szekspira.
   Po polsku 1,5–2× więcej tokenów na ten sam tekst.
-- **Liczby są drogie.** Dlatego w Dniu 2 Claude Code będzie czytał Excela
+- **Liczby są drogie.** Dlatego Claude Code czyta Excela
   skryptem, a nie „wklejał go do rozmowy".
 - Narzędzie jest OpenAI, nie Anthropic – rząd wielkości ten sam, chodzi
   o intuicję.

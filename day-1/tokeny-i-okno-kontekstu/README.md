@@ -7,14 +7,21 @@ bardzo długa rozmowa albo ogromny plik mogą sprawić, że zapomni początek.
 Pokazujemy, jak pisać krótko i konkretnie. Dalsza część to pokaz prowadzącego:
 z pliku Excel powstaje czytelny raport i prezentacja dla przełożonego. W zadaniach
 do samodzielnej pracy przygotowujemy prognozę wydatków na rok i własny „zestaw
-narzędzi" Wydziału, który zespół może sobie przekazywać.
+narzędzi" Działu, który zespół może sobie przekazywać.
 
-Materiał do szkolenia „Wykorzystanie systemu AI Claude we współpracy z
-Excel, PowerPoint oraz automatyzacja zadań" (Urząd Miejski w Opolu,
-prowadzący: Kasper Kalfas).
+Materiał do szkolenia AI dla Wodociągów i Kanalizacji w Opolu (WiK Opole) — tokeny, okno kontekstu i wtyczki, materiał dodatkowy do pracy własnej.
 
-**Miejsce w agendzie:** krótki wstęp na początku **Bloku D (Claude Code –
-pierwszy kontakt)** albo praca własna między Blokiem C a D.
+**Miejsce w agendzie:** praca własna lub demo poza głównymi blokami; zad. 1–4
+uzupełniają blok „Narzędzia GenAI” (Dzień 1), zad. 7–8 nawiązują do bloku
+„GenAI w praktyce” (Dzień 3).
+
+**Procesy w ćwiczeniach** (fikcyjne, wzorowane na pracy działu finansowego WiK):
+**Proces 1** – raz w miesiącu koszty działów z systemu ERP trafiają do zestawienia
+miesięcznego w Excelu; **Proces 2** – dane z zestawień miesięcznych trafiają do
+zestawienia rocznego z prognozą kosztów dla banku i rady nadzorczej; **Proces 3** –
+z zestawienia rocznego powstaje prezentacja dla zarządu i interesariuszy. Dane:
+`day-1/materialy/` (`generuj_dane_wik.py` odtwarza pliki i wypisuje klucz).
+
 
 | Zadania | Forma | Czas | Wymaga |
 |---|---|---|---|
@@ -50,7 +57,7 @@ widzi jednocześnie).
       Cowork, i kilka nawyków, które oszczędzają okno.
 - [ ] **[04 – „Proszę" i „dziękuję" też kosztują – jak pisać oszczędnie](04-grzecznosc-kosztuje-tokeny.md)** *(6 min)*
       — to samo polecenie w trzech wersjach na tokenizerze: rzeczowe,
-      „pismo urzędowe" i P.K.Z.O. Co tniemy, a czego nie.
+      „pismo służbowe" i P.K.Z.O. Co tniemy, a czego nie.
 - [ ] **[05 – MCP – jak Claude sięga po dane i narzędzia poza rozmową](05-mcp-czyli-jak-claude-siega-po-dane.md)** *(8 min)*
       — serwer / klient / model; `/mcp` i `/context` na własnym koncie, jedno
       wywołanie krok po kroku, dlaczego podpięcie ERP to decyzja IT i Zamawiającego.
@@ -66,10 +73,10 @@ widzi jednocześnie).
 - [ ] **[09 – Prognoza wykonania na rok – skill z internetu w Cowork](09-prognoza-z-zewnetrznym-skillem.md)** *(30 min, praca własna)*
       — skills.sh → checklist bezpieczeństwa → upload `SKILL.md` → ARIMA/SARIMA
       na fikcyjnych 36 miesiącach (`materialy/`), sprawdzian „średnia × 12" (Proces 2).
-- [ ] **[10 – Własna wtyczka Wydziału – analiza odchyleń i zestawienie dla banku jedną komendą](10-wlasna-wtyczka-wydzialu.md)** *(40 min, praca własna)*
+- [ ] **[10 – Własna wtyczka Działu – analiza odchyleń i zestawienie dla banku jedną komendą](10-wlasna-wtyczka-dzialu.md)** *(40 min, praca własna)*
       — szablon opisu wtyczki do wklejenia (profil, struktura działów, dwie
       komendy, skill z zasadami), złożenie przez Cowork, test na plikach z repo,
-      prezentacja. Most do `/zamknij-miesiac` w Dniu 2.
+      prezentacja. Most do własnej komendy `/zamknij-miesiac` w Claude Code.
 - [ ] **[11 – Wtyczka dla zespołu – pobierz, przekaż, wgraj, popraw](11-wtyczka-dla-zespolu.md)** *(25 min, praca własna w parach)*
       — plik `.plugin` jako dokument zespołu: Download → przegląd → Upload na
       drugim koncie, ten sam test u obu, edycja progu, właściciel wersji,
@@ -94,10 +101,10 @@ Aktualne modele Claude (Opus 5, Sonnet 5 – stan na wrzesień 2026) mają
 okno kontekstu **1 000 000 tokenów**. Brzmi jak „nieskończoność", ale
 patrz zadanie 2: okno zapełnia się szybciej, niż się wydaje.
 
-> Zasada bezpieczeństwa danych z Bloku B obowiązuje też tutaj: do
+> Zasada bezpieczeństwa danych z bloku o danych obowiązuje też tutaj: do
 > tokenizera OpenAI i do Claude wklejamy **tylko tekst fikcyjny lub
 > jawny** (np. zdania z tych zadań), nigdy fragmenty realnych dokumentów
-> Urzędu (`CLAUDE.md`, sekcja o bezpieczeństwie danych).
+> WiK (`CLAUDE.md`, sekcja o bezpieczeństwie danych).
 
 ## Narzędzia
 

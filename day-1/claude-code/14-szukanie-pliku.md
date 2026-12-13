@@ -1,8 +1,6 @@
 # Zadanie 14: Szukanie pliku w gąszczu folderów
 
-Ćwiczenie do szkolenia „Wykorzystanie systemu AI Claude we współpracy z
-Excel, PowerPoint oraz automatyzacja zadań" (Urząd Miejski w Opolu, Dzień 1,
-**Blok D, 60 min: Claude Code – pierwszy kontakt**).
+Ćwiczenie do szkolenia AI dla Wodociągów i Kanalizacji w Opolu (WiK Opole) — Claude Cowork i Claude Code, materiał dodatkowy do pracy własnej.
 
 **Cel:** szukać po **treści**, nie po nazwie – opisać, czego szukacie,
 i dostać ścieżkę do pliku.
@@ -13,7 +11,7 @@ i dostać ścieżkę do pliku.
 
 - Folder `test-claude-code` (po zadaniu 13): `Wrzesien/`, `Pazdziernik/`,
   `archiwum/`. W archiwum leży `zal_3_korekta.xlsx` – nazwa nic nie mówi,
-  ale w środku jest wydział Zieleni Miejskiej.
+  ale w środku jest dział Transportu i Sprzętu.
 
 ## Kroki
 
@@ -21,7 +19,7 @@ i dostać ścieżkę do pliku.
 
    ```
    Znajdź w tym folderze i podfolderach wszystkie pliki, w których
-   występuje wydział „Zieleni Miejskiej". Podaj pełne ścieżki.
+   występuje dział „Transportu i Sprzętu". Podaj pełne ścieżki.
    ```
 
    **Sprawdź:** Claude wymienia **6 plików**, w tym
@@ -35,8 +33,8 @@ i dostać ścieżkę do pliku.
    Kwota wykonana? Podaj kwotę, dział i ścieżkę do pliku.
    ```
 
-   **Sprawdź:** **860 000 zł, Wydział Inwestycji**,
-   `Pazdziernik\UM_zestawienie_pazdziernik_PODSUMOWANIE.xlsx`.
+   **Sprawdź:** **860 000 zł, Dział Inwestycji**,
+   `Pazdziernik\WiK_zestawienie_pazdziernik_PODSUMOWANIE.xlsx`.
 
 3. Otwórzcie wskazany plik z podanej ścieżki i potwierdźcie kwotę
    w Excelu.

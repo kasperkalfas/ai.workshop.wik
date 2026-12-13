@@ -1,8 +1,6 @@
 # Zadanie 4: „Proszę" i „dziękuję" też kosztują – jak pisać oszczędnie
 
-Ćwiczenie do szkolenia „Wykorzystanie systemu AI Claude we współpracy z
-Excel, PowerPoint oraz automatyzacja zadań" (Urząd Miejski w Opolu, Dzień 1,
-wstęp do **Bloku D: Claude Code – pierwszy kontakt**).
+Ćwiczenie do szkolenia AI dla Wodociągów i Kanalizacji w Opolu (WiK Opole) — tokeny, okno kontekstu i wtyczki, materiał dodatkowy do pracy własnej.
 
 **Cel:** porównać na liczniku trzy wersje tego samego polecenia
 i odróżnić słowa, które coś wnoszą, od słów, które tylko zajmują okno.
@@ -25,24 +23,24 @@ W pojedynczej rozmowie to nic – ale w `CLAUDE.md`, komendzie
 1. **Wersja rzeczowa:**
 
    ```
-   Podaj sumę wydatków działu 750 za sierpień 2026.
+   Podaj sumę wydatków działu 410 za sierpień 2026.
    ```
 
-   Zapiszcie liczbę tokenów. Kropka to osobny token, „750" i „2026"
+   Zapiszcie liczbę tokenów. Kropka to osobny token, „410" i „2026"
    rozpadają się na kawałki.
 
-2. **Wersja „pismo urzędowe":**
+2. **Wersja „pismo służbowe":**
 
    ```
-   Dzień dobry, czy mógłby Pan uprzejmie podać mi sumę wydatków działu 750 za sierpień 2026? Z góry bardzo dziękuję!
+   Dzień dobry, czy mógłby Pan uprzejmie podać mi sumę wydatków działu 410 za sierpień 2026? Z góry bardzo dziękuję!
    ```
 
    **Sprawdź:** kilkanaście tokenów więcej, treść polecenia identyczna.
 
-3. **Wersja P.K.Z.O.** ([zadanie 1 z Bloku C](../claude-zadania/01-formula-pkzo.md)):
+3. **Wersja P.K.Z.O.** ([zadanie 1 z zestawu Claude Czat](../claude-zadania/01-formula-pkzo.md)):
 
    ```
-   Jesteś analitykiem budżetowym. Z arkusza "sierpien_2026" podaj sumę wydatków działu 750. Kwotę zapisz w PLN z separatorem tysięcy, bez komentarza.
+   Jesteś analitykiem budżetowym. Z arkusza "sierpien_2026" podaj sumę wydatków działu 410. Kwotę zapisz w PLN z separatorem tysięcy, bez komentarza.
    ```
 
    **Sprawdź:** najwięcej tokenów – i to jest w porządku. Każde zdanie

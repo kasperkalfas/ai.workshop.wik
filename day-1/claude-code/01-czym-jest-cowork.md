@@ -3,7 +3,7 @@
 > **Materiał wprowadzający** (poza Blokiem C). Cowork to **nie** Claude
 > Code z terminala – to osobny, klikany tryb pracy w aplikacji Claude.
 
-**Cel:** uruchomić Cowork na koncie Urzędu (plan Team) i wykonać w nim
+**Cel:** uruchomić Cowork na koncie WiK (plan Team) i wykonać w nim
 pierwsze zadanie na fikcyjnym folderze.
 **Poziom:** podstawowy
 **Czas:** ok. 15 minut
@@ -15,7 +15,7 @@ a Claude sam pracuje w Twoich plikach i narzędziach, pokazuje na bieżąco,
 co robi, i oddaje gotowy wynik do przejrzenia. To ten sam „silnik" co
 Claude Code (zadanie 2), tylko bez terminala.
 
-Wymaga konta płatnego (Pro/Max/Team/Enterprise) – plan **Team** Urzędu
+Wymaga konta płatnego (Pro/Max/Team/Enterprise) – plan **Team** WiK
 jest objęty ([`../claude-zadania/06-plany-i-limity.md`](../claude-zadania/06-plany-i-limity.md)).
 
 ## Zasada bezpieczeństwa

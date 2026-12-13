@@ -1,18 +1,19 @@
-# Zadanie 5: Wyszukiwanie w sieci – informacje o Urzędzie Miejskim w Opolu
+# Zadanie 5: Wyszukiwanie w sieci – informacje o WiK Opole
 
 > **Materiał wprowadzający**, zakłada [zadanie 1](01-czym-jest-cowork.md)
 > i [zadanie 4](04-wtyczka-i-cowork-razem.md) jako zrobione.
 
 **Cel:** użyć Cowork do wyszukania i streszczenia **publicznych**
-informacji o Urzędzie – i za każdym razem sprawdzić źródło.
+informacji o WiK – i za każdym razem sprawdzić źródło.
 **Poziom:** podstawowy
 **Czas:** ok. 15 minut
 
 ## Dane publiczne a dane poufne
 
-Zakaz wklejania do Claude danych Urzędu dotyczy danych **wewnętrznych**
-(budżet z ERP, dane osobowe). **Nie dotyczy** tego, co Urząd sam publikuje
-na [opole.pl](https://opole.pl) i w BIP ([bip.um.opole.pl](https://www.bip.um.opole.pl/)).
+Zakaz wklejania do Claude danych WiK dotyczy danych **wewnętrznych**
+(koszty z ERP, dane klientów, dane o sieci i obiektach). **Nie dotyczy** tego,
+co WiK sam publikuje: na swojej stronie internetowej, w Biuletynie Informacji
+Publicznej i w rejestrach publicznych (np. sprawozdania finansowe w KRS).
 To zadanie korzysta wyłącznie z tych źródeł. Jedna zasada: **nie dopisuj**
 do poleceń żadnych własnych, niepublicznych informacji „w tle".
 
@@ -22,18 +23,19 @@ do poleceń żadnych własnych, niepublicznych informacji „w tle".
 2. Zacznij od prostego celu:
 
    ```
-   Wyszukaj oficjalną stronę Urzędu Miasta Opola i sprawdź aktualne
-   godziny pracy oraz adres.
+   Wyszukaj oficjalną stronę Wodociągów i Kanalizacji w Opolu i sprawdź
+   adres oraz godziny pracy Biura Obsługi Klienta.
    ```
 
 3. **Sprawdź w panelu bocznym, jakie strony Cowork odwiedził.** Powinna to
-   być domena `opole.pl`, nie przypadkowy portal.
+   być oficjalna strona spółki, nie przypadkowy portal czy katalog firm.
 4. Zadanie bliższe pracy finansowej:
 
    ```
-   Znajdź w Biuletynie Informacji Publicznej Urzędu Miasta Opola
-   opublikowane sprawozdanie z wykonania budżetu miasta za ostatni
-   dostępny rok i przygotuj podsumowanie w 5 punktach.
+   Znajdź aktualną taryfę WiK Opole za wodę i odprowadzanie ścieków
+   (cena za m³ i opłata abonamentowa) i przygotuj podsumowanie w 5 punktach:
+   ceny, okres obowiązywania, grupy odbiorców, kto zatwierdził taryfę,
+   zmiana względem poprzedniej taryfy.
    ```
 
 5. Poproś o źródło:
@@ -47,8 +49,8 @@ do poleceń żadnych własnych, niepublicznych informacji „w tle".
 
 **Sprawdź:**
 
-- [ ] źródło to `bip.um.opole.pl` lub `opole.pl`
-- [ ] rok sprawozdania w podsumowaniu = rok w dokumencie (strony bywają
+- [ ] źródło to oficjalna strona WiK albo jej BIP, a nie portal z wiadomościami
+- [ ] okres obowiązywania taryfy w podsumowaniu = okres w dokumencie (strony bywają
       nieaktualne, archiwum wygląda jak najnowsze)
 - [ ] 2 sprawdzone punkty zgadzają się z dokumentem
 
@@ -65,5 +67,5 @@ do poleceń żadnych własnych, niepublicznych informacji „w tle".
 
 - Czy Cowork znalazł poprawne informacje od razu, czy trzeba było
   dopytywać?
-- Jakie publiczne informacje (harmonogram sesji Rady, przetargi,
-  komunikaty) przydałyby się jako cykliczne zapytanie?
+- Jakie publiczne informacje (komunikaty o awariach, przetargi, zmiany
+  taryf) przydałyby się jako cykliczne zapytanie?

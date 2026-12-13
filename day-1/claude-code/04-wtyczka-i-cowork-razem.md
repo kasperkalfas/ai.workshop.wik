@@ -32,7 +32,7 @@ publiczne strony, nigdy systemy służbowe.
 2. Uruchom Cowork z celem:
 
    ```
-   Wejdź na polską Wikipedię, znajdź hasło „budżet obywatelski"
+   Wejdź na polską Wikipedię, znajdź hasło „uzdatnianie wody"
    i przygotuj krótkie, 3-zdaniowe podsumowanie.
    ```
 
@@ -53,7 +53,7 @@ publiczne strony, nigdy systemy służbowe.
 7. Nie zmieniaj ustawień. Do celu dopisz jedno zdanie:
 
    ```
-   Wejdź na polską Wikipedię, znajdź hasło „budżet obywatelski"
+   Wejdź na polską Wikipedię, znajdź hasło „uzdatnianie wody"
    i przygotuj krótkie, 3-zdaniowe podsumowanie. Użyj wbudowanej
    przeglądarki, nie mojego Chrome.
    ```

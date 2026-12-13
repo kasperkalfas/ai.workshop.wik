@@ -1,18 +1,15 @@
 # Zadanie 11: Wtyczka dla zespołu – pobierz, przekaż, wgraj, popraw
 
-Ćwiczenie do szkolenia „Wykorzystanie systemu AI Claude we współpracy z
-Excel, PowerPoint oraz automatyzacja zadań" (Urząd Miejski w Opolu, Dzień 1,
-**praca własna po szkoleniu, w parach**; kontynuacja
-[zadania 10](10-wlasna-wtyczka-wydzialu.md)).
+Ćwiczenie do szkolenia AI dla Wodociągów i Kanalizacji w Opolu (WiK Opole) — tokeny, okno kontekstu i wtyczki, materiał dodatkowy do pracy własnej.
 
 **Cel:** zamienić wtyczkę z zadania 10 z „mojej" w „naszą": przekazać ją
 drugiej osobie jako plik, sprawdzić, że oboje dostajecie te same liczby,
 zmienić jedną regułę i ustalić, kto jest właścicielem wersji.
 **Poziom:** średniozaawansowany (praktyka w Cowork, 2 osoby)
 **Czas:** ok. 25 minut
-**Wymaga:** dwa konta Cowork w planie Team Urzędu; wtyczka
-`wydzial-finansowy` z zadania 10 na jednym z nich; folder
-`Pulpit\wtyczka-wydzialu\` z plikiem
+**Wymaga:** dwa konta Cowork w planie Team WiK; wtyczka
+`dzial-finansowy` z zadania 10 na jednym z nich; folder
+`Pulpit\wtyczka-dzialu\` z plikiem
 `zestawienie_miesieczne_PODSUMOWANIE.xlsx` na obu komputerach.
 
 ## Role
@@ -22,7 +19,7 @@ zmienić jedną regułę i ustalić, kto jest właścicielem wersji.
 
 ## Co powstanie
 
-1. wtyczka `wydzial-finansowy` na **obu** kontach,
+1. wtyczka `dzial-finansowy` na **obu** kontach,
 2. dwa wyniki `/analiza-odchylen` z tego samego pliku – do porównania,
 3. wersja 1.1 wtyczki z progiem 5% zamiast 10%, z zapisanym właścicielem.
 
@@ -36,29 +33,29 @@ poprawiania.
 
 ## Co jest w pliku `.plugin`
 
-`wydzial-finansowy.plugin` to spakowany folder ze zwykłymi plikami
+`dzial-finansowy.plugin` to spakowany folder ze zwykłymi plikami
 tekstowymi (dokładne nazwy podfolderów zależą od wersji Cowork):
 
 | Element | Co zawiera | Kto to zmienia |
 |---|---|---|
 | metadane | nazwa, opis, **autor** (z konta), wersja | autor przy każdej zmianie |
-| `skills/zasady-wydzialu/SKILL.md` | zasady wspólne: format kwot, kopia przed zmianą, ton | zespół, rzadko |
+| `skills/zasady-dzialu/SKILL.md` | zasady wspólne: format kwot, kopia przed zmianą, ton | zespół, rzadko |
 | `commands/analiza-odchylen.md` | kroki komendy 1, w tym próg % | właściciel procesu |
 | `commands/zestawienie-dla-banku.md` | kroki komendy 2 | właściciel procesu |
 | `agents/`, `hooks/`, konektory | u Was puste – celowo | IT, jeśli kiedykolwiek |
 
 Skoro to tekst, można go przeczytać w Notatniku **przed wgraniem** – tak
-jak skill z internetu w zadaniu 9 – i trzymać na wspólnym dysku Wydziału
+jak skill z internetu w zadaniu 9 – i trzymać na wspólnym dysku Działu
 jako „wersję obowiązującą".
 
 ## Kroki
 
 ### Krok 1 (A): pobierz wtyczkę – 3 min
 
-**Zrób:** Cowork → **Customize → Plugins → wydzial-finansowy → Download**.
-Plik `wydzial-finansowy.plugin` przekażcie B (dysk wspólny, pendrive).
+**Zrób:** Cowork → **Customize → Plugins → dzial-finansowy → Download**.
+Plik `dzial-finansowy.plugin` przekażcie B (dysk wspólny, pendrive).
 
-**Sprawdź:** w **Customize → Plugins → wydzial-finansowy → Commands** widać
+**Sprawdź:** w **Customize → Plugins → dzial-finansowy → Commands** widać
 obie komendy. Pokażcie B treść `analiza-odchylen`.
 
 ### Krok 2 (B): przeczytaj i wgraj – 4 min
@@ -80,7 +77,7 @@ potem **Customize → Plugins → „+" → Upload plugin** → wskażcie `.plug
 
 **Sprawdź:**
 
-- [ ] liczba wydziałów powyżej 10%: u obu **7** (klucz)
+- [ ] liczba działów powyżej 10%: u obu **7** (klucz)
 - [ ] kolejność top 5: **taka sama**
 - [ ] komentarze: mogą różnić się słowami. Jeśli różnią się **treścią**
       (inny wniosek), komenda jest za mało precyzyjna – zapiszcie, jakie
@@ -88,9 +85,9 @@ potem **Customize → Plugins → „+" → Upload plugin** → wskażcie `.plug
 
 ### Krok 4 (B): zmień regułę – 5 min
 
-Scenariusz: Skarbnik chce widzieć odchylenia już od 5%.
+Scenariusz: dyrektor finansowy chce widzieć odchylenia już od 5%.
 
-**Zrób:** **Customize → Plugins → wydzial-finansowy → Commands →
+**Zrób:** **Customize → Plugins → dzial-finansowy → Commands →
 analiza-odchylen → Edit**. Zmieńcie `10%` na `5%` i dopiszcie krok:
 
 ```
@@ -109,11 +106,11 @@ Zapiszcie i uruchomcie komendę ponownie.
 
 **Zrób (B):** Download poprawionej wtyczki, przekażcie A.
 **Zrób (A):** najpierw **usuńcie** starą wersję (Customize → Plugins →
-wydzial-finansowy → usuń), dopiero potem **Upload plugin** z nowym plikiem.
+dzial-finansowy → usuń), dopiero potem **Upload plugin** z nowym plikiem.
 
 **Sprawdź:**
 
-- [ ] A ma **jedną** wtyczkę `wydzial-finansowy`, nie dwie (dwie o tej
+- [ ] A ma **jedną** wtyczkę `dzial-finansowy`, nie dwie (dwie o tej
       samej nazwie = nie wiadomo, która się uruchomiła)
 - [ ] A uruchamia `/analiza-odchylen` – jest grupa „do obserwacji"
 - [ ] w „Notatkach własnych" wpisaliście, **kto jest właścicielem wersji**:
@@ -129,11 +126,11 @@ zostaje na dysku – włączenie to jedno kliknięcie.
 ## Wtyczka czy skill? Krótka reguła
 
 Cowork ma dwa wbudowane narzędzia: **tworzenie wtyczek** (zadanie 10)
-i **tworzenie skilli** (Blok C, zadanie 7). Łatwo je pomylić:
+i **tworzenie skilli** (zestaw Claude Czat, zadanie 7). Łatwo je pomylić:
 
 | Chcecie… | Wystarczy skill | Potrzebna wtyczka |
 |---|---|---|
-| żeby Claude pisał notatki w stylu Wydziału | ✔ | |
+| żeby Claude pisał notatki w stylu Działu | ✔ | |
 | jedną powtarzalną komendę `/` na cały proces | | ✔ |
 | kilka komend ze wspólnymi zasadami | | ✔ |
 | przekazać zespołowi „jak my to robimy" w jednym pliku | | ✔ |
@@ -158,8 +155,8 @@ nie macie wtyczki, macie skill.**
   Wtyczka z konektorami albo skryptami idzie do IT.
 - **Dane bez zmian.** Ćwiczenie w parach = dwa razy dane fikcyjne.
   Prawdziwe zestawienie na czyimkolwiek koncie – tylko za pisemną zgodą
-  Zamawiającego (Blok B).
-- **W Dniu 2 to samo w Claude Code.** `CLAUDE.md` + folder
+  Zamawiającego (blok o danych).
+- **To samo w Claude Code.** `CLAUDE.md` + folder
   `.claude/commands/` robią to, co plik `.plugin` – i mają Git do
   wersjonowania. Zobaczycie oba podejścia i wybierzecie swoje.
 
@@ -167,7 +164,7 @@ nie macie wtyczki, macie skill.**
 
 - Czy wyniki `/analiza-odchylen` u A i B były identyczne w liczbach?
   A w komentarzach?
-- Kto jest właścicielem wersji wtyczki `wydzial-finansowy` i gdzie leży
+- Kto jest właścicielem wersji wtyczki `dzial-finansowy` i gdzie leży
   plik „obowiązujący"?
 - Co z Waszej pracy jest skillem (styl, zasady), a co wtyczką (proces
   z komendą)?

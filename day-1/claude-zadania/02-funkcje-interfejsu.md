@@ -1,8 +1,6 @@
 # Zadanie 2: Poznanie interfejsu Claude – funkcje, które warto znać
 
-Ćwiczenie do szkolenia „Wykorzystanie systemu AI Claude we współpracy z
-Excel, PowerPoint oraz automatyzacja zadań" (Urząd Miejski w Opolu, Dzień 1,
-**Blok C, 60 min: Claude Czat w przeglądarce**).
+Ćwiczenie do szkolenia AI dla Wodociągów i Kanalizacji w Opolu (WiK Opole) — praca z Claude Czat, uzupełnienie bloku „Narzędzia GenAI” (Dzień 1) i porównania Copilot vs Claude (Dzień 2).
 
 **Cel:** poznać funkcje interfejsu Claude, które będą przydatne w codziennej
 pracy z zestawieniami i raportami – pliki, Artifacts, historię rozmów,
@@ -11,10 +9,10 @@ przykładach w kolejnych dniach.
 **Poziom:** podstawowy
 **Czas:** ok. 20 minut
 
-> **Przypomnienie z Bloku B:** wszystkie pliki i liczby w tym zadaniu są
-> przykładowe/fikcyjne. Nie wgrywaj prawdziwych danych budżetowych urzędu –
+> **Przypomnienie z bloku o danych:** wszystkie pliki i liczby w tym zadaniu są
+> przykładowe/fikcyjne. Nie wgrywaj prawdziwych danych budżetowych firmy –
 > do tego wrócimy dopiero po ustaleniu pisemnej zgody, zgodnie z zasadami
-> omówionymi w Bloku B.
+> omówionymi w bloku o danych.
 
 ## Materiały
 
@@ -41,7 +39,7 @@ Zanim przejdziesz do kroków, zlokalizuj na ekranie:
 ### Część 1: Wgrywanie i analiza pliku
 
 1. Weź gotowy, fikcyjny plik `zestawienie_przykladowe.xlsx`
-   (`day-1/materialy/`) – zestawienie kilku wydziałów urzędu z kolumnami:
+   (`day-1/materialy/`) – zestawienie kilku działów firmy z kolumnami:
    dział, kwota planowana, kwota wykonana, miesiąc.
 2. Kliknij ikonę wgrywania pliku przy polu wiadomości i dodaj ten plik do
    rozmowy.
@@ -54,7 +52,7 @@ Zanim przejdziesz do kroków, zlokalizuj na ekranie:
 
 4. Zwróć uwagę, że Claude "widzi" tylko to, co jest w pliku – nazwy kolumn i
    arkuszy pomagają mu zrozumieć dane szybciej (to samo metadane, o których
-   mówiliśmy w Bloku B).
+   mówiliśmy w bloku o danych).
 
 ### Część 2: Artifacts – gdy odpowiedź to więcej niż tekst
 
@@ -84,7 +82,7 @@ Zanim przejdziesz do kroków, zlokalizuj na ekranie:
    i zadaj to samo pytanie co w kroku 3 – porównaj długość i ton odpowiedzi.
 9. Sprawdź w Ustawieniach funkcję pamięci (jeśli dostępna na Waszym
    koncie/planie) – Claude może zapamiętywać ustalenia między rozmowami
-   (np. że pracujesz w urzędzie i wolisz zwięzłe odpowiedzi po polsku).
+   (np. że pracujesz w firmie i wolisz zwięzłe odpowiedzi po polsku).
 10. Otwórz **"New chat"**, wróć do listy rozmów po lewej i odnajdź rozmowę z
     tego zadania – w praktyce tak wygląda wracanie do wcześniejszej pracy.
 
@@ -98,7 +96,7 @@ Zanim przejdziesz do kroków, zlokalizuj na ekranie:
 - Styl odpowiedzi i pamięć to ustawienia, które warto skonfigurować raz na
   początku, a nie za każdym razem tłumaczyć Claude, jak ma odpowiadać.
 - To, co widzieliście dziś na pojedynczym, fikcyjnym pliku, to dokładnie ten
-  sam mechanizm, którego użyjemy w Dniu 2 do pracy z zanonimizowanym
+  sam mechanizm, którego można użyć do pracy z zanonimizowanym
   przykładem zestawienia miesięcznego.
 
 ## Notatki własne

@@ -1,8 +1,6 @@
 # Zadanie 13: Porządkowanie plików – tworzenie folderów i segregacja
 
-Ćwiczenie do szkolenia „Wykorzystanie systemu AI Claude we współpracy z
-Excel, PowerPoint oraz automatyzacja zadań" (Urząd Miejski w Opolu, Dzień 1,
-**Blok D, 60 min: Claude Code – pierwszy kontakt**).
+Ćwiczenie do szkolenia AI dla Wodociągów i Kanalizacji w Opolu (WiK Opole) — Claude Cowork i Claude Code, materiał dodatkowy do pracy własnej.
 
 **Cel:** zrobić porządek w folderze pełnym pomieszanych plików jednym
 poleceniem – ale to Wy wybieracie logikę porządkowania.
@@ -11,7 +9,7 @@ poleceniem – ale to Wy wybieracie logikę porządkowania.
 
 ## Materiały
 
-- Folder `test-claude-code` (po zadaniu 11): 4 pliki `UM_*.xlsx`
+- Folder `test-claude-code` (po zadaniu 11): 4 pliki `WiK_*.xlsx`
   z września i października „na kupie" w folderze głównym. `archiwum/`
   zostawiamy w spokoju.
 
@@ -24,7 +22,7 @@ poleceniem – ale to Wy wybieracie logikę porządkowania.
    je pogrupować. Na razie nic nie przenoś.
    ```
 
-2. Claude zaproponuje np. „po miesiącu" albo „po wydziale". **Wy
+2. Claude zaproponuje np. „po miesiącu" albo „po dziale". **Wy
    decydujecie**, co ma sens w Waszej pracy.
 3. Zatwierdźcie kierunek i poproście o wykonanie:
 
@@ -37,8 +35,8 @@ poleceniem – ale to Wy wybieracie logikę porządkowania.
 4. Claude pokaże plan: który plik → do którego folderu. Przeczytajcie
    i zatwierdźcie.
 5. **Sprawdź** w Eksploratorze:
-   - [ ] `Wrzesien/` – 2 pliki (`UM_zestawienie_wrzesien_2026.xlsx`,
-         `UM_zestawienie_wrzesien_wydzialy.xlsx`)
+   - [ ] `Wrzesien/` – 2 pliki (`WiK_zestawienie_wrzesien_2026.xlsx`,
+         `WiK_zestawienie_wrzesien_dzialy.xlsx`)
    - [ ] `Pazdziernik/` – 2 pliki
    - [ ] folder główny – bez plików `.xlsx`; `archiwum/` bez zmian
 

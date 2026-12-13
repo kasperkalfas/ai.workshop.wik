@@ -7,7 +7,7 @@
 >
 > **Ważne rozróżnienie:** to ćwiczenie testuje samą mechanikę wyszukiwania,
 > nie zastępuje procedury delegacji służbowej. Prawdziwy wyjazd służbowy
-> pracownika urzędu (np. na szkolenie czy konferencję samorządową) rozliczasz
+> pracownika firmy (np. na szkolenie czy konferencję branży wodociągowej) rozliczasz
 > zgodnie z wewnętrznymi przepisami o delegacjach i zamówieniach publicznych
 > – nie rezerwuje się go prywatnym kontem Booking.com/Kiwi.com.
 
@@ -35,8 +35,8 @@ jest dostępny – zasada pracy jest identyczna.
 
    ```
    P: Jesteś doradcą podróży planującym wyjazdy grupowe.
-   K: Planuję (przykładowy) wyjazd studyjny dla dwóch pracowników urzędu
-      na konferencję samorządową w Brukseli, na trzy dni w drugiej połowie
+   K: Planuję (przykładowy) wyjazd studyjny dla dwóch pracowników firmy
+      na konferencję branży wodociągowej w Brukseli, na trzy dni w drugiej połowie
       przyszłego miesiąca. Wylot z Wrocławia lub Katowic – z Opola nie ma
       bezpośrednich lotów. Terminy elastyczne, budżet ograniczony.
    Z: Znajdź najtańsze połączenia lotnicze w obie strony.
@@ -75,10 +75,10 @@ jest dostępny – zasada pracy jest identyczna.
   zamiast otwierać kilkanaście kart, opisujesz swoje warunki raz i
   dostajesz zestawienie. Im dokładniejsze ograniczenia (O), tym mniej
   bezużytecznych wyników.
-- W urzędzie realny wyjazd służbowy (delegacja, konferencja, szkolenie)
+- W firmie realny wyjazd służbowy (delegacja, konferencja, szkolenie)
   podlega odrębnym procedurom – zamówieniom publicznym i wewnętrznym
   zasadom rozliczania delegacji. Ten mechanizm przyda się raczej do
-  własnych, prywatnych wyjazdów niż do organizowania delegacji urzędu.
+  własnych, prywatnych wyjazdów niż do organizowania delegacji firmy.
 
 ## Notatki własne
 

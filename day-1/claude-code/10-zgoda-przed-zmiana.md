@@ -1,8 +1,6 @@
 # Zadanie 10: Claude Code zawsze pyta o zgodę przed zmianą
 
-Ćwiczenie do szkolenia „Wykorzystanie systemu AI Claude we współpracy z
-Excel, PowerPoint oraz automatyzacja zadań" (Urząd Miejski w Opolu, Dzień 1,
-**Blok D, 60 min: Claude Code – pierwszy kontakt**).
+Ćwiczenie do szkolenia AI dla Wodociągów i Kanalizacji w Opolu (WiK Opole) — Claude Cowork i Claude Code, materiał dodatkowy do pracy własnej.
 
 **Cel:** przećwiczyć mechanizm kontroli – Claude Code nic nie zmienia bez
 pytania, a odrzucenie propozycji niczego nie psuje.
@@ -38,5 +36,5 @@ pytania, a odrzucenie propozycji niczego nie psuje.
 - Ta sama zasada co w Cowork i wtyczce Chrome (tryb Manual): Claude pyta,
   zanim zmieni cokolwiek trwałego.
 - Odrzucenie to bezpieczny, normalny krok – nie błąd.
-- Dzięki temu cały Blok D i Dzień 2 można testować bez obaw: zawsze
+- Dzięki temu cały zestaw można testować bez obaw: zawsze
   widzicie propozycję, zanim się wykona.

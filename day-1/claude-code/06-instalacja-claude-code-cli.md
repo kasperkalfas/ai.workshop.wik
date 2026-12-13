@@ -1,20 +1,18 @@
 # Zadanie 6: Instalacja Claude Code CLI
 
-Ćwiczenie do szkolenia „Wykorzystanie systemu AI Claude we współpracy z
-Excel, PowerPoint oraz automatyzacja zadań" (Urząd Miejski w Opolu, Dzień 1,
-**Blok D, 60 min: Claude Code – pierwszy kontakt**).
+Ćwiczenie do szkolenia AI dla Wodociągów i Kanalizacji w Opolu (WiK Opole) — Claude Cowork i Claude Code, materiał dodatkowy do pracy własnej.
 
 **Cel:** mieć działający Claude Code przed zadaniami 7–19.
 **Poziom:** podstawowy
 **Czas:** ok. 5 minut
 
-> Jeśli IT Urzędu zainstalowało Claude Code centralnie, ten plik jest
+> Jeśli IT WiK zainstalowało Claude Code centralnie, ten plik jest
 > ściągawką „co się wydarzyło", nie instrukcją do wykonania na żywo.
 
 ## Wymagania
 
 - Windows 10 (build 1809+) lub nowszy, min. 4 GB RAM, internet.
-- Konto Pro, Max, Team lub Enterprise. Urząd ma **Team** – każdy
+- Konto Pro, Max, Team lub Enterprise. WiK ma **Team** – każdy
   uczestnik jest objęty.
 
 ## Kroki
@@ -51,7 +49,7 @@ Excel, PowerPoint oraz automatyzacja zadań" (Urząd Miejski w Opolu, Dzień 1,
    ```
 
 5. **Zaloguj się.** Otworzy się przeglądarka – zaloguj się kontem Claude
-   z planu Team Urzędu, wróć do terminala, naciśnij Enter.
+   z planu Team WiK, wróć do terminala, naciśnij Enter.
 
 **Sprawdź:**
 

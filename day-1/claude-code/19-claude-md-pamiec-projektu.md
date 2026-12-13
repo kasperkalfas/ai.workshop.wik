@@ -1,8 +1,6 @@
 # Zadanie 19: CLAUDE.md – pamięć projektu, żeby nie tłumaczyć wszystkiego od nowa
 
-Ćwiczenie do szkolenia „Wykorzystanie systemu AI Claude we współpracy z
-Excel, PowerPoint oraz automatyzacja zadań" (Urząd Miejski w Opolu, Dzień 1,
-**Blok D, 60 min: Claude Code – pierwszy kontakt**, materiał dodatkowy).
+Ćwiczenie do szkolenia AI dla Wodociągów i Kanalizacji w Opolu (WiK Opole) — Claude Cowork i Claude Code, materiał dodatkowy do pracy własnej.
 
 **Cel:** zapisać zasadę w pliku `CLAUDE.md` i sprawdzić, że Claude Code
 stosuje ją w nowej rozmowie bez przypominania.
@@ -62,11 +60,11 @@ w tym folderze.
 - `CLAUDE.md` to zwykły plik tekstowy – można go edytować w Notatniku.
 - Jest **przypisany do folderu**, nie do konta – inaczej niż pamięć
   w czacie.
-- Dla Urzędu: raz zapisujecie format kwot, zakaz danych osobowych, styl
-  komunikatów – i nie powtarzacie tego przy każdej rozmowie. W Dniu 2
-  zbudujecie taki plik dla Procesu 1 i 2.
+- Dla WiK: raz zapisujecie format kwot, zakaz danych osobowych, styl
+  komunikatów – i nie powtarzacie tego przy każdej rozmowie. Taki plik warto
+  zbudować dla Procesu 1 i 2.
 
 ## Notatki własne
 
 - Jakie 2–3 zasady zapisał(a)byś w `CLAUDE.md` folderu z zestawieniami
-  swojego wydziału?
+  swojego działu?

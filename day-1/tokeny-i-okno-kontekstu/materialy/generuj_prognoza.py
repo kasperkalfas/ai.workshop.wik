@@ -1,4 +1,4 @@
-"""Generator fikcyjnych danych do zadania 9 (prognoza wykonania z zewnetrznym skillem).
+"""Generator fikcyjnych danych WiK Opole do zadania 9 (prognoza wykonania z zewnetrznym skillem).
 
 Uruchom:  python generuj_prognoza.py
 Tworzy (nadpisuje) w biezacym folderze:
@@ -14,14 +14,14 @@ from openpyxl.styles import Font
 random.seed(2026)
 
 DZIALY = [
-    ("600", "Transport i łączność",                      1_900_000, 0.04, {1: 1.25, 2: 1.20, 12: 1.15, 7: 0.90, 8: 0.90}),
-    ("750", "Administracja publiczna",                    1_500_000, 0.02, {12: 1.10}),
-    ("801", "Oświata i wychowanie",                       5_000_000, 0.05, {7: 0.70, 8: 0.70, 9: 1.15, 1: 1.05}),
-    ("851", "Ochrona zdrowia",                              270_000, 0.03, {1: 1.10, 2: 1.10, 11: 1.05}),
-    ("852", "Pomoc społeczna",                            1_700_000, 0.06, {12: 1.20, 1: 1.05}),
-    ("900", "Gospodarka komunalna i ochrona środowiska", 1_250_000, 0.03, {5: 1.10, 6: 1.10, 9: 1.05}),
-    ("921", "Kultura i ochrona dziedzictwa narodowego",    600_000, 0.02, {6: 1.30, 7: 1.20, 8: 1.20, 12: 1.10}),
-    ("926", "Kultura fizyczna",                            430_000, 0.03, {6: 1.25, 7: 1.25, 8: 1.15, 1: 0.85}),
+    ("110", "Produkcja wody",        5_000_000, 0.04, {6: 1.15, 7: 1.25, 8: 1.20}),
+    ("120", "Sieć wodociągowa",      1_900_000, 0.05, {1: 1.25, 2: 1.20, 12: 1.10, 7: 0.90}),
+    ("210", "Sieć kanalizacyjna",    1_700_000, 0.04, {6: 1.15, 7: 1.20, 8: 1.10}),
+    ("220", "Oczyszczanie ścieków",  1_250_000, 0.03, {3: 1.15, 4: 1.10}),
+    ("310", "Obsługa klienta",         600_000, 0.02, {1: 1.15, 7: 0.85}),
+    ("320", "Transport i sprzęt",      430_000, 0.03, {1: 1.20, 2: 1.15, 12: 1.10}),
+    ("410", "Administracja",         1_500_000, 0.02, {12: 1.10}),
+    ("420", "Laboratorium",            270_000, 0.03, {6: 1.10, 7: 1.15, 8: 1.15}),
 ]
 
 def wykonanie(baza, trend_roczny, sezon, rok_idx, miesiac):
@@ -41,7 +41,7 @@ for rok_idx, rok in enumerate((2023, 2024, 2025)):
         for kod, nazwa, baza, trend, sezon in DZIALY:
             ws.append([f"{rok}-{m:02d}", kod, nazwa, wykonanie(baza, trend, sezon, rok_idx, m)])
 ws.column_dimensions["A"].width = 10
-ws.column_dimensions["C"].width = 44
+ws.column_dimensions["C"].width = 24
 ws.column_dimensions["D"].width = 14
 wb.save("wykonanie_miesieczne_2023-2025.xlsx")
 
@@ -54,7 +54,7 @@ for c in ws2[1]:
 for m in range(1, 13):
     for kod, nazwa, *_ in DZIALY:
         ws2.append([f"2026-{m:02d}", kod, nazwa, None, None, None])
-for col, w in zip("ABCDEF", (10, 8, 44, 14, 18, 18)):
+for col, w in zip("ABCDEF", (10, 8, 24, 14, 18, 18)):
     ws2.column_dimensions[col].width = w
 wb2.save("kalendarz_2026.xlsx")
 

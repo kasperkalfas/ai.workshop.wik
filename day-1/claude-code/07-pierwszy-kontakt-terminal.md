@@ -1,8 +1,6 @@
 # Zadanie 7: Pierwszy kontakt z terminalem Claude Code
 
-Ćwiczenie do szkolenia „Wykorzystanie systemu AI Claude we współpracy z
-Excel, PowerPoint oraz automatyzacja zadań" (Urząd Miejski w Opolu, Dzień 1,
-**Blok D, 60 min: Claude Code – pierwszy kontakt**).
+Ćwiczenie do szkolenia AI dla Wodociągów i Kanalizacji w Opolu (WiK Opole) — Claude Cowork i Claude Code, materiał dodatkowy do pracy własnej.
 
 **Cel:** zobaczyć, że z Claude Code rozmawia się dokładnie tak samo jak
 z Claude Czat – tylko okno wygląda inaczej.
@@ -12,7 +10,7 @@ z Claude Czat – tylko okno wygląda inaczej.
 ## Materiały
 
 - Claude Code uruchomiony w `C:\Szkolenie\dzien-1\praca\test-claude-code`
-  (podfolder skopiowanych materiałów `../claude-code-cli/materialy/`; klucz
+  (podfolder skopiowanych materiałów `../materialy/`; klucz
   odpowiedzi w README tego folderu). Ten sam folder służy do zadań 7–15, bez resetowania.
 - Na tym etapie wystarczy ekran prowadzącego – nie każdy musi mieć
   zainstalowane u siebie.

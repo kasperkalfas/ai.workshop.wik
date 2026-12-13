@@ -1,11 +1,9 @@
 # Zadanie 6: Wtyczki (plugins) – skille, konektory, komendy i subagenci w jednym pakiecie
 
-Ćwiczenie do szkolenia „Wykorzystanie systemu AI Claude we współpracy z
-Excel, PowerPoint oraz automatyzacja zadań" (Urząd Miejski w Opolu, Dzień 1,
-wstęp do **Bloku D: Claude Code – pierwszy kontakt**).
+Ćwiczenie do szkolenia AI dla Wodociągów i Kanalizacji w Opolu (WiK Opole) — tokeny, okno kontekstu i wtyczki, materiał dodatkowy do pracy własnej.
 
 **Cel:** otworzyć katalog wtyczek w Cowork, rozebrać jedną wtyczkę
-finansową na cztery elementy i zapisać pomysł na wtyczkę Wydziału.
+finansową na cztery elementy i zapisać pomysł na wtyczkę Działu.
 **Poziom:** podstawowy
 **Czas:** ok. 8 minut
 **Wymaga:** Claude Cowork (aplikacja desktopowa). Niczego nie instalujemy.
@@ -20,9 +18,9 @@ rzeczy, które już znacie.
 
 | Element | Co to jest | Gdzie już to widzieliście |
 |---|---|---|
-| **Skill** | wiedza i sposób pracy („jak pisać notatkę o odchyleniach") | [zad. 7–8 z Bloku C](../claude-zadania/07-skill-notatka-budzetowa.md) |
+| **Skill** | wiedza i sposób pracy („jak pisać notatkę o odchyleniach") | [zad. 7–8 z zestawu Claude Czat](../claude-zadania/07-skill-notatka-budzetowa.md) |
 | **Konektor (MCP)** | dostęp do danych: dysk, poczta, kalendarz | [zadanie 5](05-mcp-czyli-jak-claude-siega-po-dane.md) |
-| **Komenda `/`** | jedna komenda = cały opisany przepływ pracy | [`/zamknij-miesiac`](../claude-code-cli/10-claude-md-i-wlasna-komenda.md) |
+| **Komenda `/`** | jedna komenda = cały opisany przepływ pracy | `/zamknij-miesiac` |
 | **Subagent** | „pracownik" z **własnym oknem kontekstu**; agent główny dostaje tylko wynik | nowość |
 
 Subagenci to powód, dla którego wtyczki radzą sobie z zadaniami, które
@@ -45,10 +43,10 @@ sprawdza – a główna rozmowa się nie zapycha.
    | Komendy `/` | |
    | Subagenci (tak / nie) | |
 
-   **Sprawdź:** które konektory wymagałyby pisemnej zgody Urzędu/PNT,
+   **Sprawdź:** które konektory wymagałyby pisemnej zgody WiK/PNT,
    zanim ktokolwiek je podepnie?
 
-4. **Rozmowa (3 min):** wtyczka „Proces 1 + 2" dla Waszego wydziału – co
+4. **Rozmowa (3 min):** wtyczka „Proces 1 + 2" dla Waszego działu – co
    byłoby skillem, co konektorem, jak nazwalibyście komendę, co robiliby
    subagenci? (W zadaniu 10 zbudujecie ją naprawdę.)
 
@@ -67,4 +65,4 @@ sprawdza – a główna rozmowa się nie zapycha.
 
 - Jaką wtyczkę z katalogu sprawdzicie po szkoleniu (na danych
   fikcyjnych)? Co ma robić?
-- Jak nazywałaby się główna komenda `/` wtyczki Waszego wydziału?
+- Jak nazywałaby się główna komenda `/` wtyczki Waszego działu?

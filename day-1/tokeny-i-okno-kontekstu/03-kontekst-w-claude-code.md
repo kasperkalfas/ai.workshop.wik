@@ -1,8 +1,6 @@
 # Zadanie 3: Kontekst w praktyce – Claude Code i Cowork
 
-Ćwiczenie do szkolenia „Wykorzystanie systemu AI Claude we współpracy z
-Excel, PowerPoint oraz automatyzacja zadań" (Urząd Miejski w Opolu, Dzień 1,
-wstęp do **Bloku D: Claude Code – pierwszy kontakt**).
+Ćwiczenie do szkolenia AI dla Wodociągów i Kanalizacji w Opolu (WiK Opole) — tokeny, okno kontekstu i wtyczki, materiał dodatkowy do pracy własnej.
 
 **Cel:** zobaczyć okno kontekstu „na liczniku" i użyć trzech poleceń,
 które nim sterują: `/context`, `/compact`, `/clear`.
@@ -10,7 +8,7 @@ które nim sterują: `/context`, `/compact`, `/clear`.
 **Czas:** ok. 7 minut
 **Wymaga:** Claude Code ([instalacja](../claude-code/06-instalacja-claude-code-cli.md))
 uruchomiony w `C:\Szkolenie\dzien-1\praca\test-claude-code` (podfolder
-skopiowanych materiałów `../claude-code-cli/materialy/`).
+skopiowanych materiałów `../materialy/`).
 
 ## Trzy polecenia
 
@@ -72,7 +70,7 @@ skopiowanych materiałów `../claude-code-cli/materialy/`).
 5. **(Jeśli jest Cowork)** Otwórzcie Cowork i pokażcie pasek kontekstu po
    prawej – ten sam mechanizm graficznie.
 
-## Nawyki na Dzień 2
+## Nawyki na co dzień
 
 1. Jeden temat = jedna rozmowa (`/clear` między zadaniami).
 2. Proście o **podsumowanie** pliku, nie o wklejenie całości.

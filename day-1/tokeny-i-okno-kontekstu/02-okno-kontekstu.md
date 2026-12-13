@@ -1,8 +1,6 @@
 # Zadanie 2: Okno kontekstu – ile Claude widzi naraz
 
-Ćwiczenie do szkolenia „Wykorzystanie systemu AI Claude we współpracy z
-Excel, PowerPoint oraz automatyzacja zadań" (Urząd Miejski w Opolu, Dzień 1,
-wstęp do **Bloku D: Claude Code – pierwszy kontakt**).
+Ćwiczenie do szkolenia AI dla Wodociągów i Kanalizacji w Opolu (WiK Opole) — tokeny, okno kontekstu i wtyczki, materiał dodatkowy do pracy własnej.
 
 **Cel:** zmierzyć, ile okna kontekstu zajmuje jeden długi dokument,
 i zobaczyć w czacie, że Claude pamięta początek rozmowy – dopóki okno
@@ -22,16 +20,16 @@ zapełniło.
 | Okno | ≈ stron (ang.) | Modele (09.2026) |
 |---|---|---|
 | 200 000 | 500 | Claude Haiku 4.5 |
-| 1 000 000 | 3 000 | **Claude Opus 5, Sonnet 5** (plan Team Urzędu) |
+| 1 000 000 | 3 000 | **Claude Opus 5, Sonnet 5** (plan Team WiK) |
 
 Po polsku ok. 1,5–2× mniej stron (zadanie 1).
 
 ## Materiały
 
 - https://platform.openai.com/tokenizer
-- Claude Czat (konto Urzędu).
-- Długi **jawny** tekst, np. ustawa z ISAP (isap.sejm.gov.pl) skopiowana
-  jako tekst. **Nie** dokumenty Urzędu.
+- Claude Czat (konto WiK).
+- Długi **jawny** tekst, np. ustawa o zbiorowym zaopatrzeniu w wodę z ISAP (isap.sejm.gov.pl) skopiowana
+  jako tekst. **Nie** dokumenty WiK.
 
 ## Kroki
 
@@ -76,7 +74,7 @@ Po polsku ok. 1,5–2× mniej stron (zadanie 1).
 - **Długa rozmowa = gorsza jakość**, jeszcze zanim okno się zapełni.
   W Claude Code: `/clear` (zadanie 3).
 - **„W oknie" = „wysłane do dostawcy".** Kolejny powód, dla którego
-  realne dane Urzędu nie trafiają do Claude bez pisemnej zgody (Blok B).
+  realne dane WiK nie trafiają do Claude bez pisemnej zgody (blok o danych).
 
 ## Notatki własne
 

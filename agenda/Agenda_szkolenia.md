@@ -4,7 +4,7 @@
 **Organizator**: Park Naukowo-Technologiczny w Opolu — dla Wodociągów i Kanalizacji w Opolu
 **Prowadzący**: Kasper Kalfas (CloudKasper)
 **Terminy**: do ustalenia z PNT — 3 dni, ok. 4 h dydaktyczne dziennie (łącznie ok. 12 h, z wyłączeniem przerw)
-**Godziny**: propozycja 8:30–13:00 (4 h zajęć + 2 przerwy po 15 min)
+**Godziny**: propozycja 8:30–13:00 (4 h zajęć + 2 przerwy po 15 min); Dzień 1: 8:30–13:15 (przerwa 30 min o 9:30 + przerwa 15 min)
 **Miejsce**: do ustalenia
 **Uczestnicy**: do ustalenia (liczba osób, działy)
 
@@ -18,12 +18,13 @@ Status: wersja robocza na podstawie agendy od PNT z 13.10.2026, z dodanym blokie
 | Godzina | Blok | Czas |
 |---|---|---|
 | 8:30 – 9:00 | A. Przedstawienie i świadomość AI (PNT) | 30 min |
-| 9:00 – 10:15 | B. Wstęp do AI: Machine Learning, GenAI, Tooling AI | 75 min |
-| 10:15 – 10:30 | Przerwa | |
-| 10:30 – 11:00 | C. Etyka AI | 30 min |
-| 11:00 – 11:45 | D. Dane jako fundament AI | 45 min |
-| 11:45 – 12:00 | Przerwa | |
-| 12:00 – 13:00 | E. Przedstawienie narzędzi GenAI | 60 min |
+| 9:00 – 9:30 | B. Wstęp do AI: Machine Learning, GenAI, Tooling AI (cz. 1) | 30 min |
+| 9:30 – 10:00 | Przerwa | 30 min |
+| 10:00 – 10:45 | B. Wstęp do AI: Machine Learning, GenAI, Tooling AI (cz. 2) | 45 min |
+| 10:45 – 11:15 | C. Etyka AI | 30 min |
+| 11:15 – 12:00 | D. Dane jako fundament AI | 45 min |
+| 12:00 – 12:15 | Przerwa | 15 min |
+| 12:15 – 13:15 | E. Przedstawienie narzędzi GenAI | 60 min |
 
 ### Blok A (30 min) — Przedstawienie i świadomość AI
 - Część prowadzona przez PNT.

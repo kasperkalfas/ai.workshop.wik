@@ -1,8 +1,6 @@
 # Zadanie 5: MCP – jak Claude sięga po dane i narzędzia poza rozmową
 
-Ćwiczenie do szkolenia „Wykorzystanie systemu AI Claude we współpracy z
-Excel, PowerPoint oraz automatyzacja zadań" (Urząd Miejski w Opolu, Dzień 1,
-wstęp do **Bloku D: Claude Code – pierwszy kontakt**).
+Ćwiczenie do szkolenia AI dla Wodociągów i Kanalizacji w Opolu (WiK Opole) — tokeny, okno kontekstu i wtyczki, materiał dodatkowy do pracy własnej.
 
 **Cel:** zobaczyć na własnym koncie, jakie konektory (serwery MCP) są
 podpięte, ile miejsca zajmują w oknie kontekstu, i prześledzić jedno
@@ -15,7 +13,7 @@ wywołanie krok po kroku.
 Model **nic nie widzi poza oknem kontekstu** – nie zna kalendarza, nie
 otworzy dysku sieciowego. **MCP (Model Context Protocol)** to standardowe
 „gniazdo USB", przez które Claude podłącza zewnętrzne dane i narzędzia.
-„Konektory" z Bloku C (Google Calendar, Booking, Kiwi) to gotowe serwery
+„Konektory" z zestawu Claude Czat (Google Calendar, Booking, Kiwi) to gotowe serwery
 MCP; w Claude Code ten sam mechanizm konfiguruje plik `.mcp.json` – i tą
 drogą IT mogłoby kiedyś podpiąć ERP w trybie tylko-odczyt.
 
@@ -59,7 +57,7 @@ drogą IT mogłoby kiedyś podpiąć ERP w trybie tylko-odczyt.
    z punktu 1 powyżej, płacony w każdej rozmowie.
 
 3. **Prześledźcie jedno wywołanie.** Jeśli macie podpięty kalendarz
-   (prywatny, z Bloku C), w Claude Czat:
+   (prywatny, z zestawu Claude Czat), w Claude Czat:
 
    ```
    Co mam jutro w kalendarzu? Zanim odpowiesz, napisz jednym zdaniem,
@@ -82,7 +80,7 @@ drogą IT mogłoby kiedyś podpiąć ERP w trybie tylko-odczyt.
    - Eksport z ERP przez MCP (Proces 1): jaki serwer, jakie narzędzia,
      kto za to odpowiada – Wy czy IT?
    - Wynik z serwera trafia do okna, czyli do dostawcy modelu. Czy to
-     zgodne z zasadą z Bloku B?
+     zgodne z zasadą z bloku o danych?
    - Ile konektorów naprawdę potrzebujecie? Co robi 8 nieużywanych
      z oknem kontekstu?
 
@@ -90,16 +88,16 @@ drogą IT mogłoby kiedyś podpiąć ERP w trybie tylko-odczyt.
 
 - **MCP nie daje dostępu „do wszystkiego".** Serwer wystawia konkretne
   narzędzia (np. *odczytaj*, ale nie *usuń*); zakres ustala ten, kto
-  konfiguruje – dla systemów Urzędu IT.
+  konfiguruje – dla systemów WiK IT.
 - **Każdy serwer = koszt stały w oknie.** Odłączcie to, czego nie
   używacie.
 - **Wynik z serwera = dane wysłane do dostawcy.** Konektor do poczty
-  służbowej, ERP, rejestrów – tylko za pisemną zgodą Urzędu/PNT.
+  służbowej, ERP, rejestrów – tylko za pisemną zgodą WiK/PNT.
 - **MCP ≠ skill.** Skill = *jak coś robić*; MCP = *dostęp do danych
   i czynności*. Oba zajmują okno.
 
 ## Notatki własne
 
 - Ile konektorów macie podpiętych? Ile z nich używacie co tydzień?
-- Które systemy Urzędu miałyby sens jako serwer MCP – i w jakim trybie
+- Które systemy WiK miałyby sens jako serwer MCP – i w jakim trybie
   (odczyt / zapis)?

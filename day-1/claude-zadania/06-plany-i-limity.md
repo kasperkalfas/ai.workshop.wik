@@ -1,12 +1,12 @@
-# Zadanie 6: Plany i limity – darmowy Claude, plan Team urzędu, Claude Code
+# Zadanie 6: Plany i limity – darmowy Claude, plan Team firmy, Claude Code
 
-> **Materiał dodatkowy – poza Blokiem C.** Urząd pracuje na planie **Team**
+> **Materiał dodatkowy – poza Blokiem C.** WiK pracuje na planie **Team**
 > (szczegóły w ściągawce niżej), więc na szkoleniu limity nie są problemem –
 > ale warto rozumieć, czym plan Team różni się od darmowego konta, na którym
 > być może ćwiczycie po godzinach, i co z tego wynika dla Claude Code.
 
 **Cel:** zrozumieć, co obejmuje darmowy plan claude.ai, na czym polega plan
-Team, na którym pracuje Urząd, oraz czym jest Claude Code (narzędzie CLI) i
+Team, na którym pracuje WiK, oraz czym jest Claude Code (narzędzie CLI) i
 od jakiego planu jest dostępne.
 **Poziom:** podstawowy
 
@@ -46,9 +46,9 @@ odnawia się co kilka godzin.
 **Czego NIE ma w darmowym planie:** dostępu do Claude Code CLI – to
 zaczyna się dopiero od planu **Pro**.
 
-## Ściągawka: plan Team – na takim pracuje Urząd Miejski w Opolu
+## Ściągawka: plan Team – na takim pracuje WiK Opole
 
-Urząd ma licencję na planie **Team**, więc to on jest realnie istotny dla
+WiK ma licencję na planie **Team**, więc to on jest realnie istotny dla
 uczestników (ważniejszy niż darmowy plan opisany wyżej).
 
 **Dwa typy miejsc (seat) w jednej organizacji – można je mieszać:**
@@ -63,7 +63,7 @@ uczestników (ważniejszy niż darmowy plan opisany wyżej).
   **150 miejsc** – powyżej tego wchodzi się w plan Enterprise (dodatkowo:
   SSO/SCIM zaawansowane, audit logi, IP allowlisting, custom retention
   danych itd.).
-- Administrator organizacji (np. dział IT Urzędu) decyduje, kto dostaje
+- Administrator organizacji (np. dział IT WiK) decyduje, kto dostaje
   jakie miejsce – w praktyce osoby intensywnie korzystające z Claude Code
   (CLI) często dostają Premium ze względu na wyższy limit, ale **dostęp do
   Claude Code mają oba typy miejsc**, nie tylko Premium.
@@ -88,7 +88,7 @@ uczestników (ważniejszy niż darmowy plan opisany wyżej).
   ustawienie "bez trenowania" dotyczy tego, czy Anthropic uczy się na
   danych, a nie tego, czy dane trafiają do systemu AI w ogóle.
 
-> Ceny i limity zmieniają się – przed szkoleniem/rozmową z Urzędem warto
+> Ceny i limity zmieniają się – przed szkoleniem/rozmową z WiK warto
 > zweryfikować aktualny stan na [claude.com/pricing](https://claude.com/pricing)
 > (kwoty powyżej pochodzą z tej strony, stan na wrzesień 2026).
 

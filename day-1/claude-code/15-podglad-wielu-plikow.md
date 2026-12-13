@@ -1,8 +1,6 @@
 # Zadanie 15: Podgląd wielu plików naraz
 
-Ćwiczenie do szkolenia „Wykorzystanie systemu AI Claude we współpracy z
-Excel, PowerPoint oraz automatyzacja zadań" (Urząd Miejski w Opolu, Dzień 1,
-**Blok D, 60 min: Claude Code – pierwszy kontakt**).
+Ćwiczenie do szkolenia AI dla Wodociągów i Kanalizacji w Opolu (WiK Opole) — Claude Cowork i Claude Code, materiał dodatkowy do pracy własnej.
 
 **Cel:** dostać jedną odpowiedź z sześciu plików – bez otwierania żadnego
 w Excelu.
@@ -55,7 +53,7 @@ w Excelu.
 ## Na co zwrócić uwagę
 
 - Automatyzacja to nie tylko przenoszenie plików – to też **czytanie
-  i łączenie danych z wielu plików naraz**. To zapowiedź Procesu 1 i 2
-  z Dnia 2.
+  i łączenie danych z wielu plików naraz**. To zapowiedź automatyzacji Procesu 1 i 2
+  (zestawienia miesięczne i roczne).
 - **Zawsze proście o rozbicie na pojedyncze liczby** – żeby wiedzieć,
   skąd wziął się wynik.

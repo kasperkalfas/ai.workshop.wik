@@ -1,9 +1,6 @@
 # Zadanie 9: Prognoza wykonania na rok – skill z internetu w Cowork
 
-Ćwiczenie do szkolenia „Wykorzystanie systemu AI Claude we współpracy z
-Excel, PowerPoint oraz automatyzacja zadań" (Urząd Miejski w Opolu, Dzień 1,
-**praca własna po szkoleniu** albo demo prowadzącego; nawiązuje do
-Procesu 2 – prognozy dla banku).
+Ćwiczenie do szkolenia AI dla Wodociągów i Kanalizacji w Opolu (WiK Opole) — tokeny, okno kontekstu i wtyczki, materiał dodatkowy do pracy własnej.
 
 **Cel:** znaleźć gotowy skill prognozowania na skills.sh, sprawdzić go,
 wgrać do Cowork, zrobić prognozę 2026 na fikcyjnych 36 miesiącach –
@@ -23,15 +20,15 @@ i ocenić, czy prosta metoda „średnia × 12" nie wystarczy.
 ## W trzech zdaniach
 
 Dziś prognoza dla banku to „wykonanie narastająco ÷ miesiące × 12".
-Nie widzi **sezonowości** (oświata siada w wakacje) ani **trendu**.
+Nie widzi **sezonowości** (produkcja wody rośnie w upały) ani **trendu**.
 Modele szeregów czasowych to widzą – a skill ze [skills.sh](https://skills.sh)
 (publiczny katalog skilli, każdy to `SKILL.md` na GitHubie) spisuje
 wiedzę analityka w jednym pliku.
 
-> **Checklist bezpieczeństwa z [zadania 8 z Bloku C](../claude-zadania/08-skille-z-internetu.md)
+> **Checklist bezpieczeństwa z [zadania 8 z zestawu Claude Czat](../claude-zadania/08-skille-z-internetu.md)
 > obowiązuje w całości.** Skill z internetu to instrukcja od obcej
 > osoby, którą Claude wykona w Waszym imieniu. Tu – na danych fikcyjnych.
-> W Urzędzie – po ocenie IT.
+> W WiK – po ocenie IT.
 
 ## Przygotowanie
 
@@ -47,14 +44,14 @@ Folder `Pulpit\prognoza\` z **kopiami** dwóch plików z `materialy/`
 
 | Dział | Trend/rok | Sezonowość |
 |---|---|---|
-| 600 Transport | +4 % | szczyt I–II i XII, dołek VII–VIII |
-| 750 Administracja | +2 % | lekki szczyt XII |
-| 801 Oświata | +5 % | **VII–VIII ok. 70 %**, IX ok. 115 % |
-| 851 Ochrona zdrowia | +3 % | I–II wyżej |
-| 852 Pomoc społeczna | +6 % | szczyt XII |
-| 900 Gospodarka komunalna | +3 % | V–VI wyżej |
-| 921 Kultura | +2 % | szczyt VI–VIII |
-| 926 Kultura fizyczna | +3 % | szczyt VI–VIII, dołek I |
+| 110 Produkcja wody | +4 % | **szczyt VI–VIII** (VII ok. 125 %) – upały, podlewanie, energia na pompowanie |
+| 120 Sieć wodociągowa | +5 % | **szczyt I–II** (ok. 120–125 %) i XII – awarie rur przy mrozach; lekki dołek VII |
+| 210 Sieć kanalizacyjna | +4 % | szczyt VI–VIII – nawalne deszcze, przeciążenia kanałów |
+| 220 Oczyszczanie ścieków | +3 % | III–IV wyżej – roztopy i wody opadowe |
+| 310 Obsługa klienta | +2 % | szczyt I (rozliczenia roczne), dołek VII |
+| 320 Transport i sprzęt | +3 % | szczyt I–II i XII – sprzęt zimowy, paliwo |
+| 410 Administracja | +2 % | lekki szczyt XII |
+| 420 Laboratorium | +3 % | VI–VIII wyżej – więcej badań wody latem |
 
 ## Kroki
 
@@ -108,14 +105,14 @@ wykresy → weryfikacja.
 
 Porównajcie 5 punktów agenta z tabelą wyżej:
 
-- [ ] wakacyjny spadek w 801
-- [ ] zimowy szczyt w 600
-- [ ] letni szczyt w 921 / 926
+- [ ] letni szczyt w 110 (produkcja wody)
+- [ ] zimowy szczyt w 120 (awarie sieci)
+- [ ] letni szczyt w 210 / 420
 - [ ] SARIMA wygrał w większości działów (dane **mają** sezonowość)
 
 ### Krok 7: Sprawdzian zdrowego rozsądku (5 min)
 
-W Excelu, dla działu 801: **średnia miesięczna 2025 × 12 × 1,05**.
+W Excelu, dla działu 110: **średnia miesięczna 2025 × 12 × 1,04**.
 Porównajcie z sumą prognozy SARIMA na 2026 z `kalendarz_2026_prognoza.xlsx`.
 
 **Sprawdź:**
@@ -138,11 +135,11 @@ Porównajcie z sumą prognozy SARIMA na 2026 z `kalendarz_2026_prognoza.xlsx`.
   uczciwsza niż „model".
 - **Drogie w tokenach.** Uruchamiajcie raz, na całych danych.
 - Po ćwiczeniu skill można wyłączyć (Customize → Skills). Ten sam
-  skrypt da się uruchomić ponownie w Claude Code (Dzień 2) z nowymi
+  skrypt da się uruchomić ponownie w Claude Code z nowymi
   danymi.
 
 ## Notatki własne
 
 - Co skill instaluje / uruchamia? Przeszedłby ocenę IT bez zmian?
-- Różnica między „średnia × 12 × 1,05" a sumą SARIMA dla 801?
-- Komu w Urzędzie pokazalibyście przedział 95 % – i po co?
+- Różnica między „średnia × 12 × 1,04" a sumą SARIMA dla 110?
+- Komu w WiK pokazalibyście przedział 95 % – i po co?

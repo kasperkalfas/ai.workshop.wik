@@ -1,8 +1,6 @@
 # Zadanie 18: Tryby pracy – pytaj / akceptuj automatycznie / tylko planuj
 
-Ćwiczenie do szkolenia „Wykorzystanie systemu AI Claude we współpracy z
-Excel, PowerPoint oraz automatyzacja zadań" (Urząd Miejski w Opolu, Dzień 1,
-**Blok D, 60 min: Claude Code – pierwszy kontakt**, materiał dodatkowy).
+Ćwiczenie do szkolenia AI dla Wodociągów i Kanalizacji w Opolu (WiK Opole) — Claude Cowork i Claude Code, materiał dodatkowy do pracy własnej.
 
 **Cel:** przełączyć się między trzema trybami i zobaczyć, co każdy
 zmienia.
@@ -64,7 +62,7 @@ wiadomości.
 
 ## Na co zwrócić uwagę
 
-- **Domyślny** – na start i do pracy na danych Urzędu (nawet
+- **Domyślny** – na start i do pracy na danych WiK (nawet
   zanonimizowanych).
 - **Plan mode** – do „burzy mózgów" o dużych zmianach: bezpiecznie, bo
   nic się nie wykona.

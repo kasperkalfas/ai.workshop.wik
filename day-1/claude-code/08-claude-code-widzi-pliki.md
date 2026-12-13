@@ -1,8 +1,6 @@
 # Zadanie 8: Claude Code „widzi" pliki bez wgrywania
 
-Ćwiczenie do szkolenia „Wykorzystanie systemu AI Claude we współpracy z
-Excel, PowerPoint oraz automatyzacja zadań" (Urząd Miejski w Opolu, Dzień 1,
-**Blok D, 60 min: Claude Code – pierwszy kontakt**).
+Ćwiczenie do szkolenia AI dla Wodociągów i Kanalizacji w Opolu (WiK Opole) — Claude Cowork i Claude Code, materiał dodatkowy do pracy własnej.
 
 **Cel:** zobaczyć kluczową różnicę względem czatu – Claude Code czyta
 pliki prosto z folderu, nikt niczego nie wgrywa.

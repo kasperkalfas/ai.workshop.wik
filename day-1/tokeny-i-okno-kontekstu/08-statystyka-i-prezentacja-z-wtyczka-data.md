@@ -1,9 +1,6 @@
 # Zadanie 8: Od analizy do prezentacji dla przełożonego – skill statystyczny i PowerPoint
 
-Ćwiczenie do szkolenia „Wykorzystanie systemu AI Claude we współpracy z
-Excel, PowerPoint oraz automatyzacja zadań" (Urząd Miejski w Opolu, Dzień 1,
-**demo prowadzącego na koniec Bloku D** albo praca własna po szkoleniu;
-kontynuacja [zadania 7](07-dashboard-z-wtyczka-data.md)).
+Ćwiczenie do szkolenia AI dla Wodociągów i Kanalizacji w Opolu (WiK Opole) — tokeny, okno kontekstu i wtyczki, materiał dodatkowy do pracy własnej.
 
 **Cel:** uruchomić skill analizy statystycznej na danych z zadania 7,
 zamienić wszystko w prezentację PowerPoint dla przełożonego i sprawdzić,
@@ -51,7 +48,7 @@ Po prawej podzadania (statystyki → odstające → różnice między działami
 ### Krok 2: Sprawdźcie jeden wniosek ręcznie (3 min)
 
 Agent pokaże 3–5 „najsilniejszych ustaleń". Wybierzcie jeden (np.
-„dział 801 ma najwyższą zmienność miesięczną") i policzcie w Excelu
+„dział 110 ma najwyższą zmienność miesięczną") i policzcie w Excelu
 min/max w tym wierszu.
 
 **Sprawdź:** jeśli wniosek jest ostrzejszy, niż uzasadniają liczby –
@@ -70,10 +67,10 @@ liczby w PLN z separatorem tysięcy, te same wykresy co w dashboardzie
 Zapisz jako wykonanie_2026_prezentacja.pptx w tym folderze.
 ```
 
-Jeśli macie pusty szablon Urzędu w folderze, dopiszcie:
+Jeśli macie pusty szablon WiK w folderze, dopiszcie:
 
 ```
-Użyj szablonu szablon_UM.pptx.
+Użyj szablonu szablon_WiK.pptx.
 ```
 
 Po prawej: projekt slajdów → plik → **konwersja do obrazów i kontrola
@@ -106,13 +103,13 @@ Na slajdzie 4 zamień wykres kołowy na słupkowy i dodaj wartości.
 - **Jedno pełne przejście zadań 7–8 potrafi zjeść kilkanaście procent
   tygodniowego limitu.** Uruchamiajcie, gdy naprawdę robicie
   zestawienie.
-- **Prezentacja od agenta = pierwsza wersja.** Dzień 3 (DataPOV) pokaże,
+- **Prezentacja od agenta = pierwsza wersja.** Dzień 3 (prezentacje z AI) pokaże,
   jak z poprawnych slajdów zrobić przekonującą prezentację.
-- **Szablon to nie dane** – pusty `.pptx` Urzędu można dać agentowi.
+- **Szablon to nie dane** – pusty `.pptx` WiK można dać agentowi.
   Prezentacja z prawdziwymi liczbami – tylko za pisemną zgodą.
 - **Na później:** Cowork → **Scheduled** – np. 1. dnia miesiąca „uruchom
-  `/validate` na nowym eksporcie i przygotuj prezentację". Temat na
-  koniec Dnia 2.
+  `/validate` na nowym eksporcie i przygotuj prezentację". Dobry temat
+  na dalszą pracę.
 
 ## Notatki własne
 

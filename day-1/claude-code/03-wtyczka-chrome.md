@@ -15,7 +15,7 @@ formularze i czytać strony w Twoim imieniu.
 
 Wbudowana przeglądarka Cowork (zadanie 1) jest osobna i izolowana –
 niższe ryzyko. Wtyczka Chrome ma dostęp do wszystkiego, na czym jesteś
-zalogowany/a – **wyższe ryzyko**. Wymaga planu płatnego; Team Urzędu jest
+zalogowany/a – **wyższe ryzyko**. Wymaga planu płatnego; Team WiK jest
 objęty.
 
 **Trzy zasady:**
@@ -24,7 +24,7 @@ objęty.
    do niczego służbowego.
 2. Zaczynaj od trybu **Manual** – Claude pyta przed każdą akcją.
 3. Nie ustawiaj „Default for all sites" na automatyczną zgodę na
-   komputerze służbowym. Działanie na systemach Urzędu = pisemna zgoda
+   komputerze służbowym. Działanie na systemach WiK = pisemna zgoda
    Zamawiającego, jak przy każdej integracji.
 
 ## Kroki

@@ -1,9 +1,6 @@
 # Zadanie 1: Formuła P.K.Z.O. – prompting dla każdego
 
-Ćwiczenie do szkolenia „Wykorzystanie systemu AI Claude we współpracy z
-Excel, PowerPoint oraz automatyzacja zadań" (Urząd Miejski w Opolu, Dzień 1,
-**Blok C, 60 min: Claude Czat w przeglądarce** – pogłębione poznanie
-interfejsu Claude i dobrych praktyk promptowania).
+Ćwiczenie do szkolenia AI dla Wodociągów i Kanalizacji w Opolu (WiK Opole) — praca z Claude Czat, uzupełnienie bloku „Narzędzia GenAI” (Dzień 1) i porównania Copilot vs Claude (Dzień 2).
 
 **Cel:** nauczyć się budować skuteczne zapytania (prompty) według prostej
 formuły P.K.Z.O. i zobaczyć na własnym przykładzie, jak bardzo poprawia to
@@ -11,8 +8,8 @@ jakość odpowiedzi.
 **Poziom:** podstawowy
 **Czas:** ok. 20 minut
 
-> **Przypomnienie z Bloku B:** ćwiczcie wyłącznie na przykładowych/fikcyjnych
-> liczbach i nazwach, nigdy na prawdziwych danych budżetowych urzędu –
+> **Przypomnienie z bloku o danych:** ćwiczcie wyłącznie na przykładowych/fikcyjnych
+> liczbach i nazwach, nigdy na prawdziwych danych budżetowych firmy –
 > zasady bezpiecznego użycia danych w Claude omówiliśmy w poprzednim bloku.
 
 Dobry prompt to klucz do uzyskania precyzyjnych i użytecznych odpowiedzi od
@@ -48,11 +45,11 @@ w [README](README.md#jak-zacząć-pracę-z-claude).
    przykład lub napisać własny na ten sam temat:
 
    ```
-   P: Jesteś doradcą finansowym wspierającym urząd w komunikacji z radnymi.
-   K: W zestawieniu miesięcznym wydatki na utrzymanie dróg wzrosły o 8%
-      względem planu, głównie przez wyższe ceny materiałów.
+   P: Jesteś doradcą finansowym wspierającym zarząd WiK w komunikacji z radą nadzorczą.
+   K: W zestawieniu miesięcznym koszty utrzymania sieci wodociągowej wzrosły
+      o 8% względem planu, głównie przez wyższe ceny rur i armatury.
    Z: Przygotuj krótką notatkę wyjaśniającą ten wzrost, którą można wysłać
-      radnym przed sesją.
+      członkom rady nadzorczej przed posiedzeniem.
    O: Maksymalnie 6 zdań, ton rzeczowy i spokojny, bez żargonu finansowego,
       po polsku.
    ```
@@ -82,9 +79,10 @@ Napisz ogłoszenie o pracę dla sekretarki.
 ```
 PERSONA: Jesteś specjalistą HR z 10-letnim doświadczeniem w rekrutacji.
 
-KONTEKST: Nasza szkoła poszukuje osoby na stanowisko sekretarki/sekretarza 
-do obsługi sekretariatu szkolnego. Praca na pełen etat, wymagana obsługa 
-programu Vulcan, kontakt z rodzicami i nauczycielami.
+KONTEKST: Nasza firma wodociągowa poszukuje osoby na stanowisko 
+specjalisty ds. obsługi klienta w Biurze Obsługi Klienta. Praca na pełen etat, 
+wymagana obsługa systemu billingowego, kontakt z mieszkańcami telefonicznie 
+i na miejscu.
 
 ZADANIE: Stwórz profesjonalne ogłoszenie o pracę, które przyciągnie 
 odpowiednich kandydatów.
@@ -98,7 +96,7 @@ OGRANICZENIA:
 
 ---
 
-## 💡 Przykład 2: Planowanie budżetu wydziału
+## 💡 Przykład 2: Planowanie budżetu działu
 
 ### ❌ Słaby prompt:
 ```
@@ -107,10 +105,10 @@ Pomóż mi z budżetem.
 
 ### ✅ Dobry prompt (P.K.Z.O.):
 ```
-PERSONA: Jesteś doświadczonym doradcą finansowym wspierającym jednostki
-samorządowe.
+PERSONA: Jesteś doświadczonym doradcą finansowym wspierającym spółki
+wodociągowo-kanalizacyjne.
 
-KONTEKST: Planuję (przykładowy, fikcyjny) budżet wydziału na 2027 rok.
+KONTEKST: Planuję (przykładowy, fikcyjny) budżet działu na 2027 rok.
 Roczny budżet to około 600 000 zł. Chcę lepiej kontrolować wydatki i
 przygotować się do rozmowy o priorytetach na przyszły rok.
 

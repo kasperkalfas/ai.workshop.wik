@@ -1,19 +1,17 @@
 # Zadanie 3: Bezpieczna analiza arkusza budżetowego z Claude
 
-Ćwiczenie do szkolenia „Wykorzystanie systemu AI Claude we współpracy z
-Excel, PowerPoint oraz automatyzacja zadań" (Urząd Miejski w Opolu, Dzień 1,
-**Blok C, 60 min: Claude Czat w przeglądarce**).
+Ćwiczenie do szkolenia AI dla Wodociągów i Kanalizacji w Opolu (WiK Opole) — praca z Claude Czat, uzupełnienie bloku „Narzędzia GenAI” (Dzień 1) i porównania Copilot vs Claude (Dzień 2).
 
 **Cel:** przećwiczyć na fikcyjnym przykładzie – wzorowanym na Waszym
 realnym procesie miesięcznego zestawienia budżetowego – jak Claude czyta
 arkusz Excel, wykrywa błędy i pomaga przygotować podsumowanie, zanim w
-Dniu 2 zrobimy to samo w Claude Code.
+Claude Code robi to samo na plikach na dysku (zestaw `claude-code/`).
 **Poziom:** podstawowy
 **Czas:** ok. 20 minut
 
-> **Zasada bezpieczeństwa (z Bloku B):** w tym i każdym kolejnym zadaniu
+> **Zasada bezpieczeństwa (z bloku o danych):** w tym i każdym kolejnym zadaniu
 > pracujemy wyłącznie na danych fikcyjnych/zanonimizowanych, wzorowanych na
-> Waszych procesach – nigdy na prawdziwych danych z ERP urzędu, bez
+> Waszych procesach – nigdy na prawdziwych danych z ERP firmy, bez
 > pisemnej zgody Zamawiającego.
 
 ## Materiały
@@ -21,13 +19,13 @@ Dniu 2 zrobimy to samo w Claude Code.
 - Konto na [claude.ai](https://claude.ai).
 - Plik `../materialy/zestawienie_miesieczne_PRZYKLAD.xlsx` – wzorowany na
   Procesie 1 (eksport z ERP → zestawienie miesięczne), z wymyślonymi
-  kwotami i nazwami wydziałów. Plik celowo zawiera trzy typowe błędy z
-  Bloku B: pusty wiersz (5), niespójny format daty w kolumnie Miesiąc
+  kwotami i nazwami działów. Plik celowo zawiera trzy typowe błędy z
+  bloku o danych: pusty wiersz (5), niespójny format daty w kolumnie Miesiąc
   (wiersze 4 i 8: „2026-09" i „09.2026" zamiast „wrzesień 2026") oraz
   scaloną komórkę w kolumnie Miesiąc (wiersze 9–10), przez co ostatni
   wiersz zostaje bez wartości w tej kolumnie.
 - Plik `../materialy/zestawienie_miesieczne_PODSUMOWANIE.xlsx` – do Części
-  2. Czyste, bez błędów, ale celowo **10 wydziałów** (więcej niż limit „max
+  2. Czyste, bez błędów, ale celowo **10 działów** (więcej niż limit „max
   6 wierszy" z prompta w kroku 5) – 7 z nich przekracza plan, od +112 000 do
   +7 000 zł, więc Claude musi realnie wybrać i posortować, a nie tylko
   przepisać wszystko.
@@ -45,7 +43,7 @@ Dniu 2 zrobimy to samo w Claude Code.
    ```
 
 3. Poproś o wskazanie problemów – konkretnie, tak jak w checkliście z
-   Bloku B:
+   bloku o danych:
 
    ```
    Sprawdź ten arkusz pod kątem: scalonych komórek, niespójnych formatów
@@ -59,14 +57,14 @@ Dniu 2 zrobimy to samo w Claude Code.
 ### Część 2: Podsumowanie promptem P.K.Z.O.
 
 5. Rozpocznij **nową rozmowę** i wgraj plik
-   `zestawienie_miesieczne_PODSUMOWANIE.xlsx` (10 wydziałów, bez błędów z
+   `zestawienie_miesieczne_PODSUMOWANIE.xlsx` (10 działów, bez błędów z
    Części 1 – tu skupiamy się na samym prompcie i Artifact, nie na
    wyszukiwaniu usterek). Zbuduj prompt według formuły z
    [zadania 1](01-formula-pkzo.md), np.:
 
    ```
    P: Jesteś analitykiem finansowym przygotowującym materiał dla przełożonej.
-   K: Mam zestawienie miesięczne wydatków kilku (fikcyjnych) wydziałów urzędu.
+   K: Mam zestawienie miesięczne wydatków kilku (fikcyjnych) działów firmy.
    Z: Przygotuj krótkie podsumowanie: które działy przekroczyły plan i o ile.
    O: Format tabeli, maksymalnie 6 wierszy, kwoty w PLN, jedno zdanie
       komentarza pod tabelą.
@@ -99,7 +97,7 @@ Dniu 2 zrobimy to samo w Claude Code.
 ## Na co zwrócić uwagę
 
 - **To dokładnie mechanika Procesu 1 i 2**, tylko na małą skalę i na
-  fikcyjnych danych – w Dniu 2 przećwiczycie to samo na zanonimizowanym
+  fikcyjnych danych – w Claude Code można przećwiczyć to samo na zanonimizowanym
   przykładzie bliższym Waszej codziennej pracy, a w Claude Code (nie w
   czacie) zbudujecie z tego powtarzalny "przepis".
 - Claude dobrze wskazuje **kategorie** problemów (niespójne formaty,
@@ -109,10 +107,10 @@ Dniu 2 zrobimy to samo w Claude Code.
   tym mniej rzeczy Claude pominie.
 - Ten sam schemat – wgraj plik, poproś o analizę, poproś o podsumowanie w
   P.K.Z.O. – zadziała później na Waszym prawdziwym zestawieniu rocznym
-  (Proces 2) i przy przygotowaniu materiału dla banku (Proces 3, Dzień 3).
+  (Proces 2) i przy przygotowaniu materiału dla banku (Proces 3).
 
 ## Notatki własne
 
-- Ile z pięciu typowych błędów z Bloku B Claude znalazło samodzielnie, a
+- Ile z pięciu typowych błędów z bloku o danych Claude znalazło samodzielnie, a
   ile trzeba było wskazać wprost?
 - Czy podsumowanie w tabeli nadawało się do wysłania dalej bez poprawek?
