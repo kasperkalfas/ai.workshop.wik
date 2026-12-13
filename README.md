@@ -26,38 +26,38 @@ Pełny opis bloków: [agenda/Agenda_szkolenia.md](agenda/Agenda_szkolenia.md).
 
 ### Dzień 1 — Podstawy AI, etyka, dane i narzędzia GenAI
 
-| Godzina | Blok | Co w bloku |
-|---|---|---|
-| 8:30 – 9:00 | A. Przedstawienie i świadomość AI (PNT) | Przedstawienie, oczekiwania wobec szkolenia |
-| 9:00 – 9:30 | B. Wstęp do AI, cz. 1 | Uczenie maszynowe w wodociągach |
-| 9:30 – 10:00 | Przerwa (30 min) | |
-| 10:00 – 10:45 | B. Wstęp do AI, cz. 2 | GenAI, LLM i Bielik, RAG, agenci, halucynacje |
-| 10:45 – 11:15 | C. Etyka AI | 7 wymagań godnej zaufania AI, „AI przygotowuje, człowiek decyduje", ćwiczenie w parach |
-| 11:15 – 12:00 | D. Dane jako fundament AI | Data First, AI Second; jakość danych; co wolno wprowadzać do AI; ćwiczenie z odczytami |
-| 12:00 – 12:15 | Przerwa | |
-| 12:15 – 13:15 | E. Przedstawienie narzędzi GenAI | Mapa narzędzi, wybór narzędzia, P.K.Z.O., demo i ćwiczenia |
+| Godzina | Blok |
+|---|---|
+| 8:30 – 9:00 | A. Przedstawienie i świadomość AI (PNT) |
+| 9:00 – 9:30 | B. Wstęp do AI, cz. 1 |
+| 9:30 – 10:00 | Przerwa (30 min) |
+| 10:00 – 10:45 | B. Wstęp do AI, cz. 2 |
+| 10:45 – 11:15 | C. Etyka AI |
+| 11:15 – 12:00 | D. Dane jako fundament AI |
+| 12:00 – 12:15 | Przerwa |
+| 12:15 – 13:15 | E. Przedstawienie narzędzi GenAI |
 
 ### Dzień 2 — Systemy AI, koszty, regulacje i porównanie narzędzi
 
-| Godzina | Blok | Co w bloku |
-|---|---|---|
-| 8:30 – 9:00 | A. Kategoryzacja systemów AI | Systemy predykcyjne i generatywne, asystenci, agenci; kategorie ryzyka |
-| 9:00 – 9:30 | B. Koszty oraz infrastruktura AI | Modele rozliczeń, chmura czy model lokalny, bezpieczne wdrożenie |
-| 9:30 – 9:45 | Przerwa | |
-| 9:45 – 10:45 | C. Regulacje i AI Act — od technicznej strony | Harmonogram, wysokie ryzyko (infrastruktura krytyczna), obowiązki użytkownika, RODO |
-| 10:45 – 11:00 | Przerwa | |
-| 11:00 – 13:00 | D. Copilot vs Claude | Różnice, te same zadania w obu narzędziach, kiedy które wybrać |
+| Godzina | Blok |
+|---|---|
+| 8:30 – 9:00 | A. Kategoryzacja systemów AI |
+| 9:00 – 9:30 | B. Koszty oraz infrastruktura AI |
+| 9:30 – 9:45 | Przerwa |
+| 9:45 – 10:45 | C. Regulacje i AI Act — od technicznej strony |
+| 10:45 – 11:00 | Przerwa |
+| 11:00 – 13:00 | D. Copilot vs Claude |
 
 ### Dzień 3 — Bezpieczeństwo, AI w praktyce i wdrożenie w organizacji
 
-| Godzina | Blok | Co w bloku |
-|---|---|---|
-| 8:30 – 9:00 | A. Bezpieczeństwo AI | Wyciek danych, prompt injection, shadow AI, polityka korzystania z AI |
-| 9:00 – 10:30 | B. GenAI w praktyce | Asystenci AI, prezentacje z AI, Data Science — ćwiczenia na danych fikcyjnych |
-| 10:30 – 10:45 | Przerwa | |
-| 10:45 – 11:45 | C. Burza mózgów, cz. 1 | Pomysły na AI w działach WiK |
-| 11:45 – 12:00 | Przerwa | |
-| 12:00 – 13:00 | C. Burza mózgów, cz. 2 | Ocena wg TELOS, wybór 2–3 pomysłów, podsumowanie i certyfikaty |
+| Godzina | Blok |
+|---|---|
+| 8:30 – 9:00 | A. Bezpieczeństwo AI |
+| 9:00 – 10:30 | B. GenAI w praktyce |
+| 10:30 – 10:45 | Przerwa |
+| 10:45 – 11:45 | C. Burza mózgów, cz. 1 |
+| 11:45 – 12:00 | Przerwa |
+| 12:00 – 13:00 | C. Burza mózgów, cz. 2 |
 
 ## Materiały
 
