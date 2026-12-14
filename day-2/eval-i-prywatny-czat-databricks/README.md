@@ -13,7 +13,7 @@ Używamy więc modeli open-weight hostowanych w Databricks: gpt-oss, Qwen, Gemma
 trafiają do zewnętrznego API (ChatGPT, Gemini). **Wszystkie dane są fikcyjne.**
 
 Materiał Dnia 2: domyka slajdy „Własny czat AI” z bloku B (koszty i infrastruktura) i pokazuje,
-jak w praktyce wygląda nadzór nad systemem AI przed blokiem o AI Act.
+jak w praktyce wygląda nadzór nad systemem AI (podstawa pod blok o AI Act w Dniu 3).
 
 | Element | Gdzie |
 |---|---|
