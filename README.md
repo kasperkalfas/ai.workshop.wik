@@ -70,3 +70,9 @@ Pełny opis bloków: [agenda/Agenda_szkolenia.md](agenda/Agenda_szkolenia.md).
 | [day-1/day-1-wik-D-dane-jako-fundament.pptx](day-1/day-1-wik-D-dane-jako-fundament.pptx) | Dane jako fundament AI (z ćwiczeniem) |
 | [day-1/day-1-wik-E-narzedzia-genai.pptx](day-1/day-1-wik-E-narzedzia-genai.pptx) | Narzędzia GenAI (demo i ćwiczenia) |
 
+### Dzień 2 — pokazy
+
+| Materiał | Blok |
+|---|---|
+| [day-2/eval-i-prywatny-czat-databricks/](day-2/eval-i-prywatny-czat-databricks/README.md) | Prywatny czat BOK WiK na Databricks, trace'y i eval (pokaz i ćwiczenie) |
+

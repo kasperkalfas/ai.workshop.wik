@@ -1,0 +1,4 @@
+mlflow[databricks]>=3.4
+openai
+streamlit>=1.40
+databricks-sdk
