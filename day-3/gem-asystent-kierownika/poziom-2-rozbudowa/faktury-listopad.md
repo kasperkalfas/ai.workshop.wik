@@ -1,6 +1,6 @@
 # Faktury Działu 410 Administracja — listopad 2026 (dane fikcyjne)
 
-Plik do wklejenia lub wgrania w rozmowie z asystentem (test zadania 2: sumowanie kosztów).
+Wgraj ten plik w rozmowie z asystentem i napisz: `Zsumuj te faktury.`
 
 | Nr faktury | Dostawca | Opis | Netto | Stawka VAT | Termin płatności |
 |---|---|---|---|---|---|

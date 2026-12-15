@@ -1,7 +1,7 @@
-# Zapotrzebowanie na zakup zbiorowy — grudzień 2026 (dane fikcyjne)
+# Zamówienia na zakup wspólny — grudzień 2026 (dane wymyślone)
 
-Plik do wgrania w rozmowie z Gemem „Zakupy zbiorowe”. Każda komórka Działu 410 przysłała
-swoje zapotrzebowanie mailem; kierownik wkleja je w jednym miejscu.
+Każda osoba z działu przysłała mailem, czego potrzebuje. Wszystko wklejone w jednym miejscu.
+Dołącz ten plik w rozmowie z asystentem do zakupów wspólnych.
 
 ## Sekretariat Zarządu (Ewa Kowalczyk)
 - Papier A4 — 20 ryz

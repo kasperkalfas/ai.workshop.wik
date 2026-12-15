@@ -1,0 +1,107 @@
+{
+ "1": {
+  "strona": "https://www.dragos.com/blog/ai-assisted-ics-attack-water-utility",
+  "obraz": "https://dragos.brightspotcdn.com/dims4/default/dfd8845/2147483647/strip/true/crop/5171x2909+0+268/resize/1440x810!/format/webp/quality/90/?url=https%3A%2F%2Fdragos-production-dragos.s3.us-west-2.amazonaws.com%2Fbrightspot%2Ff0%2Ff7%2Fce235622499eab7a044e1eda34b9%2Fblog-hero-ot-cybersecurity-fundamentals-8-25.webp",
+  "plik": "01.jpg",
+  "w": 1440,
+  "h": 810
+ },
+ "2": {
+  "strona": "https://www.anthropic.com/news/disrupting-AI-espionage",
+  "obraz": "https://assets.claude.com/54a4c043c20d11033683a3d92263c09a8ac0683e.jpg",
+  "plik": "02.jpg",
+  "w": 1200,
+  "h": 630
+ },
+ "3": {
+  "strona": "https://cybernews.com/news/ai-voice-scam-hits-italian-bank-for-95-million/",
+  "obraz": "https://media.cybernews.com/images/750w/2026/09/shutterstock_2847271059.jpg",
+  "plik": "03.jpg",
+  "w": 750,
+  "h": 513
+ },
+ "4": {
+  "strona": "https://fortune.com/europe/2024/05/17/arup-deepfake-fraud-scam-victim-hong-kong-25-million-cfo/",
+  "obraz": "https://fortune.com/img-assets/wp-content/uploads/2024/05/GettyImages-1744769333-e1715942474314.jpg?resize=1200,600",
+  "plik": "04.jpg",
+  "w": 1200,
+  "h": 600
+ },
+ "5": {
+  "strona": "https://fortune.com/2023/05/02/samsung-bans-employee-use-chatgpt-data-leak/",
+  "obraz": "https://fortune.com/img-assets/wp-content/uploads/2023/05/GettyImages-1250840026-e1683009080115.jpeg?resize=1200,600",
+  "plik": "05.jpg",
+  "w": 1200,
+  "h": 600
+ },
+ "6": {
+  "strona": "https://www.securityweek.com/echoleak-ai-attack-enabled-theft-of-sensitive-data-via-microsoft-365-copilot/",
+  "obraz": "https://www.securityweek.com/wp-content/uploads/2024/04/Microsoft-Copilot-AI.jpg",
+  "plik": "06.jpg",
+  "w": 1200,
+  "h": 675
+ },
+ "7": {
+  "strona": "https://www.theregister.com/2024/02/15/air_canada_chatbot_fine/",
+  "obraz": "https://image.theregister.com/253684.jpg?imageId=253684&panox=0&panoy=0&panow=0&panoh=0&width=1200&height=683",
+  "plik": "07.jpg",
+  "w": 1200,
+  "h": 683
+ },
+ "8": {
+  "strona": "https://www.bleepingcomputer.com/news/security/123456-password-exposed-chats-for-64-million-mcdonalds-job-applications/",
+  "obraz": "https://www.bleepstatic.com/content/hl-images/2024/03/15/mcdonalds-sign.jpg",
+  "plik": "08.jpg",
+  "w": 1600,
+  "h": 900
+ },
+ "9": {
+  "strona": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-coding-platform-goes-rogue-during-code-freeze-and-deletes-entire-company-database-replit-ceo-apologizes-after-ai-engine-says-it-made-a-catastrophic-error-in-judgment-and-destroyed-all-production-data",
+  "obraz": "https://cdn.mos.cms.futurecdn.net/sXtnjVJPJvfHKaoHdvzKYi-742-80.jpg",
+  "plik": "09.jpg",
+  "w": 742,
+  "h": 417
+ },
+ "10": {
+  "strona": "https://www.theregister.com/2025/07/24/amazon_q_ai_prompt/",
+  "obraz": "https://image.theregister.com/228129.jpg?imageId=228129&panox=0&panoy=0&panow=0&panoh=0&width=1200&height=683",
+  "plik": "10.jpg",
+  "w": 1200,
+  "h": 683
+ },
+ "11": {
+  "strona": "https://www.malwarebytes.com/blog/news/2025/08/claude-ai-chatbot-abused-to-launch-cybercrime-spree",
+  "obraz": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2025/08/Claude_logo.png",
+  "plik": "11.jpg",
+  "w": 1200,
+  "h": 675
+ },
+ "12": {
+  "strona": "https://www.wiz.io/blog/wiz-research-uncovers-exposed-deepseek-database-leak",
+  "obraz": "https://www.datocms-assets.com/75231/1738180897-ds-2x.png?fm=webp",
+  "plik": "12.jpg",
+  "w": 1600,
+  "h": 813
+ },
+ "13": {
+  "strona": "https://techcrunch.com/2025/07/31/your-public-chatgpt-queries-are-getting-indexed-by-google-and-other-search-engines",
+  "obraz": "https://techcrunch.com/wp-content/uploads/2025/04/Search-in-ChatGPT.jpg?resize=1200,675",
+  "plik": "13.jpg",
+  "w": 1200,
+  "h": 675
+ },
+ "14": {
+  "strona": "https://www.bleepingcomputer.com/news/security/salesloft-breached-to-steal-oauth-tokens-for-salesforce-data-theft-attacks",
+  "obraz": "https://www.bleepstatic.com/content/hl-images/2023/07/07/salesforce.jpg",
+  "plik": "14.jpg",
+  "w": 1600,
+  "h": 900
+ },
+ "15": {
+  "strona": "https://www.wiz.io/blog/s1ngularity-supply-chain-attack",
+  "obraz": "https://www.datocms-assets.com/75231/1756299083-image-21.png?fm=webp",
+  "plik": "15.jpg",
+  "w": 1600,
+  "h": 874
+ }
+}
