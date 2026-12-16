@@ -17,6 +17,9 @@ Czego asystent nie zrobi:
 
 - **może się pomylić** — w liczbach, datach i w tym, co „już zostało zrobione”. Zawsze sprawdzaj.
 
+> **Pierwszy raz w Gemini?** Najpierw przejrzyj plik **poziom-0-podstawy/PODSTAWY-GEMINI**:
+> menu, wybór modelu, pliki, tworzenie obrazów i filmów, Canvas i Deep Research.
+
 > Zrzuty ekranu pochodzą z Gemini w wersji angielskiej, dlatego przyciski mają angielskie
 > nazwy. Przy każdym kroku podaję, jak się nazywają.
 
@@ -46,6 +49,9 @@ W folderze **poziom-1-start** są trzy gotowe dokumenty z przykładowymi danymi:
 
 Na początek możesz użyć tych przykładów. Swoje prawdziwe dane wpiszesz później —
 jak to zrobić, opisuje plik **wzory-do-uzupelnienia/JAK-UZUPELNIC**.
+
+Co jest w każdym pliku i które pliki dodać do asystenta na kolejnych poziomach,
+opisuje część **Pliki do wiedzy asystenta** na końcu tego przewodnika.
 
 ## Krok 3. Utwórz asystenta
 
@@ -160,9 +166,114 @@ przyjdzie w sobotę. Dlatego przy płatnościach warto ustawić przypomnienie dw
 
 - **Po tygodniu używania** zajrzyj do folderu **poziom-2-rozbudowa**. Nauczysz asystenta
   budżetu działu, sumowania faktur, przygotowywania grafik i czytania umów.
+  Opis krok po kroku ze zrzutami: **poziom-2-rozbudowa/KROK-PO-KROKU**.
 
 - **Jeśli zechcesz więcej**, w folderze **poziom-3-dla-chetnych** jest drugi asystent
   do zakupów wspólnych i sposób na przypomnienia, które przychodzą same.
+  Opis krok po kroku: **poziom-3-dla-chetnych/KROK-PO-KROKU**.
+
+- **Poziom 4** — Gemini czyta Twoją pocztę, kalendarz i dokumenty, dopisuje terminy
+  z maili do Kalendarza i działa w panelu z boku Gmaila i Dokumentów. Do tego wybór
+  modelu. Opis: **poziom-4-google-workspace/KROK-PO-KROKU**.
+
+## Pliki do wiedzy asystenta
+
+Część **Knowledge** (wiedza) to podręczna teczka asystenta. Co do niej włożysz, to asystent
+wie w każdej rozmowie. Czego tam nie ma, tego nie wie — albo zgaduje.
+
+### Co to jest plik „.md”
+
+Większość dokumentów w tych folderach ma na końcu nazwy **.md**. To zwykły plik
+tekstowy, taki jak z Notatnika, tylko z kilkoma umownymi znakami porządkującymi tekst:
+
+- **#** na początku linii oznacza tytuł, **##** — śródtytuł,
+
+- tekst między podwójnymi gwiazdkami, na przykład `**994**`, jest ważny (pogrubiony),
+
+- pionowe kreski **|** oddzielają kolumny tabeli, a każdy wiersz pliku to wiersz tabeli,
+
+- myślnik na początku linii to punkt na liście.
+
+Dlaczego taki plik, a nie Word?
+
+- **Asystent czyta go najdokładniej.** Tytuły i tabele mówią mu wprost, co jest czym:
+  która kolumna to godzina, a która telefon. Z kolorowego Worda lub skanu PDF łatwiej
+  coś źle odczytać.
+
+- **Poprawisz go w minutę.** Otwierasz Notatnikiem, zmieniasz jedną linijkę, zapisujesz
+  — bez formatowania i bez specjalnych programów.
+
+- **Jest mały**, więc asystent ma miejsce na wszystkie dokumenty naraz.
+
+Jeśli plik **.md** otwiera się w dziwnym programie albo wcale, kliknij go prawym
+przyciskiem myszy i wybierz *Otwórz za pomocą* → *Notatnik*. Gemini przyjmuje też
+dokumenty Google, pliki Word i PDF — dlatego umowy i zarządzenia możesz dodać w takiej
+postaci, w jakiej je dostałaś.
+
+### Poziom 1 — trzy pliki na start (folder poziom-1-start)
+
+- **01-struktura.md** — kto jest kim w WiK: zarząd, kierownicy działów, komu kto podlega
+  i do kogo iść w jakiej sprawie (na przykład laptop, urlop, faktura). Dzięki niemu
+  asystent odpowie na pytanie „do kogo z tym?” i poprawnie zaadresuje maila.
+
+- **02-godziny-pracy.md** — godziny pracy biur w każdy dzień tygodnia, numery telefonów
+  wewnętrznych, dni wolne i święta w 2027 roku. Zawiera też zasadę, że zarządzenie
+  Prezesa jest ważniejsze niż ten plik.
+
+- **03-moje-terminy.md** — Twoje stałe obowiązki: co musisz zrobić danego dnia każdego
+  miesiąca i raz w roku. Z niego asystent układa listę terminów na wybrany miesiąc.
+
+### Poziom 2 — cztery pliki dokładane do tego samego asystenta (folder poziom-2-rozbudowa)
+
+- **04-budzet-dzialu.md** — plan i wykonanie budżetu Działu 410 miesiąc po miesiącu
+  oraz przepis, jak liczyć procent wykonania i prognozę na koniec roku. Asystent
+  odczytuje z niego liczby; samo liczenie warto sprawdzić w arkuszu albo kalkulatorem.
+
+- **05-motywy-grafik.md** — jak mają wyglądać grafiki działu: kolory, zasady
+  (bez logo, najwyżej trzy linijki tekstu, zawsze numer 994 przy awarii) i gotowe opisy
+  grafik na awarię, remont i inne okazje.
+
+- **aneks-do-umowy.pdf** i **zarzadzenie.pdf** — przykład, że do wiedzy można dodać
+  także zwykłe dokumenty PDF, które obowiązują dłużej.
+
+### Poziom 3 — drugi asystent do zakupów wspólnych (folder poziom-3-dla-chetnych)
+
+- **06-zasady-zakupow.md** — progi zakupów (kto decyduje i kiedy potrzebne są trzy
+  oferty), zakaz dzielenia zamówień i kategorie kosztów do opisu faktur.
+
+- **07-cennik.md** — ceny dostawców, rabaty za większą ilość i próg darmowej dostawy.
+
+- **01-struktura.md** z poziomu 1 — żeby asystent znał osoby w dziale.
+
+### Tych plików nie dodawaj do wiedzy
+
+- **instrukcja-gema**, **dopisek-do-instrukcji** i **instrukcja-gema-zakupy** — ich tekst
+  wklejasz w pole **Instructions** (instrukcje), a nie w **Knowledge**.
+
+- **protokol-narady.pdf**, **faktury-listopad.md**, **faktura.pdf**
+  i **zamowienia-zbiorowe.md** — to sprawy jednorazowe. Dołączasz je w rozmowie przyciskiem
+  **+** obok pola do pisania. Zasada: co obowiązuje długo, idzie do wiedzy; co dotyczy
+  jednej sprawy, dołączasz do rozmowy.
+
+- **KROK-PO-KROKU**, **automatyczne-przypomnienia** i pliki z folderu **wzory-do-uzupelnienia**
+  — to instrukcje dla Ciebie, nie dla asystenta. Wzory dodajesz dopiero po wpisaniu
+  w nie swoich danych.
+
+### Dobry plik do wiedzy
+
+- **Jeden temat w jednym pliku** i nazwa, która mówi, co jest w środku.
+
+- **Na górze data ostatniej poprawki** — asystent i Ty od razu wiecie, czy dane są aktualne.
+
+- **Krótko i konkretnie**, jak dla nowej osoby w dziale. Jedna sprawa w jednym wierszu.
+
+- **Po każdej zmianie** usuń stary plik z części **Knowledge**, dodaj nowy i kliknij
+  **Update**. Asystent nie widzi zmian w pliku na Twoim komputerze.
+
+- **Nie wpisuj** haseł, danych klientów ani informacji o sieci wodociągowej i systemach
+  sterowania.
+
+## Bezpieczeństwo danych
 
 Rozmowy na koncie firmowym nie są używane do uczenia modeli Google — informuje o tym
 napis pod polem do pisania. Mimo to nie wpisujemy do asystenta danych klientów ani
