@@ -1,0 +1,314 @@
+{
+"Opole|Woda|Indywidualni|VIII 2025 - VII 2026": {
+"m3": 4865608.399999999,
+"odb": 16790.63333333333,
+"nal": 100743.8,
+"okres": [
+2
+]
+},
+"Opole|Woda|Indywidualni|VIII 2024 - VII 2025": {
+"m3": 4791132.899999999,
+"odb": 16595.983333333334,
+"nal": 99575.9,
+"okres": [
+2
+]
+},
+"Opole|Woda|Indywidualni|VIII 2023 - VII 2024": {
+"m3": 4721792.7,
+"odb": 16385.116666666665,
+"nal": 98310.7,
+"okres": [
+2
+]
+},
+"Opole|Woda|Uspołecznieni|VIII 2025 - VII 2026": {
+"m3": 2686532.7,
+"odb": 2062.1499999999996,
+"nal": 24745.8,
+"okres": [
+1
+]
+},
+"Opole|Woda|Uspołecznieni|VIII 2024 - VII 2025": {
+"m3": 2556998.0,
+"odb": 2030.125,
+"nal": 24361.5,
+"okres": [
+1
+]
+},
+"Opole|Woda|Uspołecznieni|VIII 2023 - VII 2024": {
+"m3": 2479736.9999999995,
+"odb": 2028.333333333333,
+"nal": 24340.0,
+"okres": [
+1
+]
+},
+"Turawa|Woda|Indywidualni|VIII 2025 - VII 2026": {
+"m3": 13882,
+"odb": 124.33333333333333,
+"nal": 746,
+"okres": [
+2
+]
+},
+"Turawa|Woda|Indywidualni|VIII 2024 - VII 2025": {
+"m3": 13688,
+"odb": 124.49999999999999,
+"nal": 747,
+"okres": [
+2
+]
+},
+"Turawa|Woda|Indywidualni|VIII 2023 - VII 2024": {
+"m3": 14117,
+"odb": 124.83333333333333,
+"nal": 749,
+"okres": [
+2
+]
+},
+"Turawa|Woda|Uspołecznieni|VIII 2025 - VII 2026": {
+"m3": 14938,
+"odb": 3.0,
+"nal": 36,
+"okres": [
+1
+]
+},
+"Turawa|Woda|Uspołecznieni|VIII 2024 - VII 2025": {
+"m3": 12082,
+"odb": 3.0,
+"nal": 36,
+"okres": [
+1
+]
+},
+"Turawa|Woda|Uspołecznieni|VIII 2023 - VII 2024": {
+"m3": 11064,
+"odb": 3.0,
+"nal": 36,
+"okres": [
+1
+]
+},
+"Opole|Ścieki|Indywidualni|VIII 2025 - VII 2026": {
+"m3": 5142472.5,
+"odb": 19068.866666666665,
+"nal": 114413.2,
+"okres": [
+2
+]
+},
+"Opole|Ścieki|Indywidualni|VIII 2024 - VII 2025": {
+"m3": 5063834.2,
+"odb": 18766.300000000003,
+"nal": 112597.8,
+"okres": [
+2
+]
+},
+"Opole|Ścieki|Indywidualni|VIII 2023 - VII 2024": {
+"m3": 4977860.3,
+"odb": 18447.15,
+"nal": 110682.90000000001,
+"okres": [
+2
+]
+},
+"Opole|Ścieki|Uspołecznieni|VIII 2025 - VII 2026": {
+"m3": 900659.6,
+"odb": 1417.15,
+"nal": 17005.8,
+"okres": [
+1
+]
+},
+"Opole|Ścieki|Uspołecznieni|VIII 2024 - VII 2025": {
+"m3": 889584.2,
+"odb": 1414.0416666666667,
+"nal": 16968.5,
+"okres": [
+1
+]
+},
+"Opole|Ścieki|Uspołecznieni|VIII 2023 - VII 2024": {
+"m3": 901788.5,
+"odb": 1400.9166666666667,
+"nal": 16811.0,
+"okres": [
+1
+]
+},
+"Opole|Ścieki|Przemysłowi|VIII 2025 - VII 2026": {
+"m3": 1484935.6,
+"odb": 466.93333333333334,
+"nal": 5603.2,
+"okres": [
+1
+]
+},
+"Opole|Ścieki|Przemysłowi|VIII 2024 - VII 2025": {
+"m3": 1379033.1999999997,
+"odb": 457.1,
+"nal": 5485.2,
+"okres": [
+1
+]
+},
+"Opole|Ścieki|Przemysłowi|VIII 2023 - VII 2024": {
+"m3": 1309406.7000000002,
+"odb": 434.0166666666667,
+"nal": 5208.2,
+"okres": [
+1
+]
+},
+"Turawa|Ścieki|Indywidualni|VIII 2025 - VII 2026": {
+"m3": 12843,
+"odb": 123.33333333333334,
+"nal": 740,
+"okres": [
+2
+]
+},
+"Turawa|Ścieki|Indywidualni|VIII 2024 - VII 2025": {
+"m3": 12638,
+"odb": 123.49999999999999,
+"nal": 741,
+"okres": [
+2
+]
+},
+"Turawa|Ścieki|Indywidualni|VIII 2023 - VII 2024": {
+"m3": 12904,
+"odb": 123.83333333333333,
+"nal": 743,
+"okres": [
+2
+]
+},
+"Turawa|Ścieki|Uspołecznieni|VIII 2025 - VII 2026": {
+"m3": 668,
+"odb": 1.5,
+"nal": 18,
+"okres": [
+1
+]
+},
+"Turawa|Ścieki|Uspołecznieni|VIII 2024 - VII 2025": {
+"m3": 599,
+"odb": 1.5,
+"nal": 18,
+"okres": [
+1
+]
+},
+"Turawa|Ścieki|Uspołecznieni|VIII 2023 - VII 2024": {
+"m3": 615,
+"odb": 1.5,
+"nal": 18,
+"okres": [
+1
+]
+},
+"Turawa|Ścieki|Przemysłowi|VIII 2025 - VII 2026": {
+"m3": 14020,
+"odb": 1,
+"nal": 12,
+"okres": [
+1
+]
+},
+"Turawa|Ścieki|Przemysłowi|VIII 2024 - VII 2025": {
+"m3": 10445,
+"odb": 1,
+"nal": 12,
+"okres": [
+1
+]
+},
+"Turawa|Ścieki|Przemysłowi|VIII 2023 - VII 2024": {
+"m3": 10099,
+"odb": 1,
+"nal": 12,
+"okres": [
+1
+]
+},
+"Prószków|Ścieki|Indywidualni|VIII 2025 - VII 2026": {
+"m3": 21262,
+"odb": 274.5,
+"nal": 1098,
+"okres": [
+3
+]
+},
+"Prószków|Ścieki|Indywidualni|VIII 2024 - VII 2025": {
+"m3": 20171.5,
+"odb": 268.75,
+"nal": 1075,
+"okres": [
+3
+]
+},
+"Prószków|Ścieki|Indywidualni|VIII 2023 - VII 2024": {
+"m3": 19943.1,
+"odb": 267.5,
+"nal": 1070,
+"okres": [
+3
+]
+},
+"Prószków|Ścieki|Uspołecznieni|VIII 2025 - VII 2026": {
+"m3": 538,
+"odb": 8.25,
+"nal": 33,
+"okres": [
+3
+]
+},
+"Prószków|Ścieki|Uspołecznieni|VIII 2024 - VII 2025": {
+"m3": 535,
+"odb": 8.25,
+"nal": 33,
+"okres": [
+3
+]
+},
+"Prószków|Ścieki|Uspołecznieni|VIII 2023 - VII 2024": {
+"m3": 476,
+"odb": 8.25,
+"nal": 33,
+"okres": [
+3
+]
+},
+"Prószków|Ścieki|Przemysłowi|VIII 2025 - VII 2026": {
+"m3": 554,
+"odb": 3.0,
+"nal": 12,
+"okres": [
+3
+]
+},
+"Prószków|Ścieki|Przemysłowi|VIII 2024 - VII 2025": {
+"m3": 681.5,
+"odb": 3,
+"nal": 12,
+"okres": [
+3
+]
+},
+"Prószków|Ścieki|Przemysłowi|VIII 2023 - VII 2024": {
+"m3": 457,
+"odb": 3,
+"nal": 12,
+"okres": [
+3
+]
+}
+}
